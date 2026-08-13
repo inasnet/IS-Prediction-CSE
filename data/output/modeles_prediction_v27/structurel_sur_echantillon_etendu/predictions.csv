@@ -1,0 +1,474 @@
+﻿experience,modele,jeu,societe,annee_t,annee_cible,is_reel,is_predit,erreur,erreur_absolue
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Brasseries du Maroc,2021,2022,187647583.0,143187529.0,-44460054.0,44460054.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,PROMOPHARM,2021,2022,38972320.0,33724820.0,-5247500.0,5247500.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Zellidja,2021,2022,10096.0,10251.0,155.0,155.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Brasseries du Maroc,2022,2023,227101402.0,187647583.0,-39453819.0,39453819.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Cosumar,2022,2023,508273674.0,349950242.0,-158323432.0,158323432.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,DISTY RFA,2022,2023,2928870.0,3197250.0,268380.0,268380.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Lydec,2022,2023,127308324.82,80334203.0,-46974121.81999999,46974121.81999999
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Microdata,2022,2023,20098067.0,20069301.0,-28766.0,28766.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,PROMOPHARM,2022,2023,30896094.0,38972320.0,8076226.0,8076226.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,validation,Unimer,2022,2023,6190569.0,12400973.0,6210404.0,6210404.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Brasseries du Maroc,2023,2024,136784750.0,227101402.0,90316652.0,90316652.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Cosumar,2023,2024,487874939.0,508273674.0,20398735.0,20398735.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Lydec,2023,2024,121000000.0,127308324.82,6308324.819999993,6308324.819999993
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Microdata,2023,2024,24141088.0,20098067.0,-4043021.0,4043021.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,PROMOPHARM,2023,2024,33883641.0,30896094.0,-2987547.0,2987547.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Risma,2023,2024,2509443.0,2310526.23,-198916.77000000002,198916.77000000002
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Unimer,2023,2024,2685482.0,6190569.0,3505087.0,3505087.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Zellidja,2023,2024,5410000.0,1791000.0,-3619000.0,3619000.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,AFMA,2024,2025,18592000.0,22022000.0,3430000.0,3430000.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,AKDITAL,2024,2025,5677576.0,3517549.0,-2160027.0,2160027.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,ARADEI Capital,2024,2025,13486621.63,5772362.0,-7714259.630000001,7714259.630000001
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Atlanta,2024,2025,40561252.0,54913464.0,14352212.0,14352212.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,BCP,2024,2025,2167546000.0,1727506000.0,-440040000.0,440040000.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Brasseries du Maroc,2024,2025,187996812.0,136784750.0,-51212062.0,51212062.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,CASH PLUS S.A,2024,2025,212103010.0,178171000.0,-33932010.0,33932010.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,CMGP GROUP,2024,2025,373469.0,314457.0,-59012.0,59012.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Cosumar,2024,2025,375170429.0,487874939.0,112704510.0,112704510.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,DELTA HOLDING S.A,2024,2025,16604015.0,9491501.0,-7112514.0,7112514.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,DISTY RFA,2024,2025,3737785.0,2929158.0,-808627.0,808627.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,DISWAY,2024,2025,20159189.0,20159189.0,0.0,0.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,ENNAKL,2024,2025,77889700.83150001,54433844.05558334,-23455856.775916666,23455856.775916666
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Involys,2024,2025,157108.0,99982.89,-57125.11,57125.11
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Managem,2024,2025,4321925.0,35418275.0,31096350.0,31096350.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Microdata,2024,2025,21923922.0,24141088.0,2217166.0,2217166.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,PROMOPHARM,2024,2025,38461011.0,33883641.0,-4577370.0,4577370.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,SGTM S.A,2024,2025,655609313.03,374322000.0,-281287313.03,281287313.03
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,STROC INDUSTRIE,2024,2025,893044.0,351615.0,-541429.0,541429.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Sonasid,2024,2025,156597905.35,73731175.0,-82866730.35,82866730.35
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,TAQA MOROCCO,2024,2025,232518075.0,244285642.0,11767567.0,11767567.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,TGCC S.A,2024,2025,451699378.0,162568916.0,-289130462.0,289130462.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,TOTAL MAROC,2024,2025,444872652.0,466189051.0,21316399.0,21316399.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Unimer,2024,2025,1828143.0,2685482.0,857339.0,857339.0
+structurel_sur_echantillon_etendu,Persistance_IS_t,test,Vicenne,2024,2025,365832.0,168371.0,-197461.0,197461.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Brasseries du Maroc,2021,2022,187647583.0,129063613.6875,-58583969.3125,58583969.3125
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,PROMOPHARM,2021,2022,38972320.0,29308706.896,-9663613.103999998,9663613.103999998
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Zellidja,2021,2022,10096.0,10251.0,155.0,155.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Brasseries du Maroc,2022,2023,227101402.0,132509729.52941176,-94591672.47058824,94591672.47058824
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Cosumar,2022,2023,508273674.0,314461451.5,-193812222.5,193812222.5
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,DISTY RFA,2022,2023,2928870.0,3197250.0,268380.0,268380.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Lydec,2022,2023,127308324.82,80334203.0,-46974121.81999999,46974121.81999999
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Microdata,2022,2023,20098067.0,20069301.0,-28766.0,28766.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,PROMOPHARM,2022,2023,30896094.0,29912682.715,-983411.2850000001,983411.2850000001
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,validation,Unimer,2022,2023,6190569.0,12400973.0,6210404.0,6210404.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Brasseries du Maroc,2023,2024,136784750.0,137764822.44444445,980072.4444444478,980072.4444444478
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Cosumar,2023,2024,487874939.0,342148911.85714287,-145726027.14285713,145726027.14285713
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Lydec,2023,2024,121000000.0,103821263.91,-17178736.090000004,17178736.090000004
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Microdata,2023,2024,24141088.0,20083684.0,-4057404.0,4057404.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,PROMOPHARM,2023,2024,33883641.0,29970530.43764706,-3913110.5623529404,3913110.5623529404
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Risma,2023,2024,2509443.0,1589175.4100000001,-920267.5899999999,920267.5899999999
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Unimer,2023,2024,2685482.0,9295771.0,6610289.0,6610289.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Zellidja,2023,2024,5410000.0,900625.5,-4509374.5,4509374.5
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,AFMA,2024,2025,18592000.0,22022000.0,3430000.0,3430000.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,AKDITAL,2024,2025,5677576.0,3517549.0,-2160027.0,2160027.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,ARADEI Capital,2024,2025,13486621.63,5772362.0,-7714259.630000001,7714259.630000001
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Atlanta,2024,2025,40561252.0,54913464.0,14352212.0,14352212.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,BCP,2024,2025,2167546000.0,1727506000.0,-440040000.0,440040000.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Brasseries du Maroc,2024,2025,187996812.0,137713239.68421054,-50283572.31578946,50283572.31578946
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,CASH PLUS S.A,2024,2025,212103010.0,178171000.0,-33932010.0,33932010.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,CMGP GROUP,2024,2025,373469.0,314457.0,-59012.0,59012.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Cosumar,2024,2025,375170429.0,360364665.25,-14805763.75,14805763.75
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,DELTA HOLDING S.A,2024,2025,16604015.0,8318911.428571428,-8285103.571428572,8285103.571428572
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,DISTY RFA,2024,2025,3737785.0,3063204.0,-674581.0,674581.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,DISWAY,2024,2025,20159189.0,20159189.0,0.0,0.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,ENNAKL,2024,2025,77889700.83150001,54433844.05558334,-23455856.775916666,23455856.775916666
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Involys,2024,2025,157108.0,99982.89,-57125.11,57125.11
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Managem,2024,2025,4321925.0,35418275.0,31096350.0,31096350.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Microdata,2024,2025,21923922.0,21436152.0,-487770.0,487770.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,PROMOPHARM,2024,2025,38461011.0,30187925.468888894,-8273085.531111106,8273085.531111106
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,SGTM S.A,2024,2025,655609313.03,374322000.0,-281287313.03,281287313.03
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,STROC INDUSTRIE,2024,2025,893044.0,351615.0,-541429.0,541429.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Sonasid,2024,2025,156597905.35,73731175.0,-82866730.35,82866730.35
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,TAQA MOROCCO,2024,2025,232518075.0,244285642.0,11767567.0,11767567.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,TGCC S.A,2024,2025,451699378.0,162568916.0,-289130462.0,289130462.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,TOTAL MAROC,2024,2025,444872652.0,466189051.0,21316399.0,21316399.0
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Unimer,2024,2025,1828143.0,7092341.333333333,5264198.333333333,5264198.333333333
+structurel_sur_echantillon_etendu,Moyenne_historique_entreprise,test,Vicenne,2024,2025,365832.0,168371.0,-197461.0,197461.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Brasseries du Maroc,2021,2022,187647583.0,124482208.5,-63165374.5,63165374.5
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,PROMOPHARM,2021,2022,38972320.0,29470253.0,-9502067.0,9502067.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Zellidja,2021,2022,10096.0,10251.0,155.0,155.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Brasseries du Maroc,2022,2023,227101402.0,125093914.0,-102007488.0,102007488.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Cosumar,2022,2023,508273674.0,335592639.5,-172681034.5,172681034.5
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,DISTY RFA,2022,2023,2928870.0,3197250.0,268380.0,268380.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Lydec,2022,2023,127308324.82,80334203.0,-46974121.81999999,46974121.81999999
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Microdata,2022,2023,20098067.0,20069301.0,-28766.0,28766.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,PROMOPHARM,2022,2023,30896094.0,29766304.0,-1129790.0,1129790.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,validation,Unimer,2022,2023,6190569.0,12400973.0,6210404.0,6210404.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Brasseries du Maroc,2023,2024,136784750.0,125341570.5,-11443179.5,11443179.5
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Cosumar,2023,2024,487874939.0,345574220.0,-142300719.0,142300719.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Lydec,2023,2024,121000000.0,103821263.91,-17178736.090000004,17178736.090000004
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Microdata,2023,2024,24141088.0,20083684.0,-4057404.0,4057404.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,PROMOPHARM,2023,2024,33883641.0,30062355.0,-3821286.0,3821286.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Risma,2023,2024,2509443.0,1849000.0,-660443.0,660443.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Unimer,2023,2024,2685482.0,9295771.0,6610289.0,6610289.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Zellidja,2023,2024,5410000.0,900625.5,-4509374.5,4509374.5
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,AFMA,2024,2025,18592000.0,22022000.0,3430000.0,3430000.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,AKDITAL,2024,2025,5677576.0,3517549.0,-2160027.0,2160027.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,ARADEI Capital,2024,2025,13486621.63,5772362.0,-7714259.630000001,7714259.630000001
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Atlanta,2024,2025,40561252.0,54913464.0,14352212.0,14352212.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,BCP,2024,2025,2167546000.0,1727506000.0,-440040000.0,440040000.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Brasseries du Maroc,2024,2025,187996812.0,125589227.0,-62407585.0,62407585.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,CASH PLUS S.A,2024,2025,212103010.0,178171000.0,-33932010.0,33932010.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,CMGP GROUP,2024,2025,373469.0,314457.0,-59012.0,59012.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Cosumar,2024,2025,375170429.0,347762231.0,-27408198.0,27408198.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,DELTA HOLDING S.A,2024,2025,16604015.0,7962033.0,-8641982.0,8641982.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,DISTY RFA,2024,2025,3737785.0,3063204.0,-674581.0,674581.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,DISWAY,2024,2025,20159189.0,20159189.0,0.0,0.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,ENNAKL,2024,2025,77889700.83150001,54433844.05558334,-23455856.775916666,23455856.775916666
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Involys,2024,2025,157108.0,99982.89,-57125.11,57125.11
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Managem,2024,2025,4321925.0,35418275.0,31096350.0,31096350.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Microdata,2024,2025,21923922.0,20098067.0,-1825855.0,1825855.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,PROMOPHARM,2024,2025,38461011.0,30126581.0,-8334430.0,8334430.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,SGTM S.A,2024,2025,655609313.03,374322000.0,-281287313.03,281287313.03
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,STROC INDUSTRIE,2024,2025,893044.0,351615.0,-541429.0,541429.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Sonasid,2024,2025,156597905.35,73731175.0,-82866730.35,82866730.35
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,TAQA MOROCCO,2024,2025,232518075.0,244285642.0,11767567.0,11767567.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,TGCC S.A,2024,2025,451699378.0,162568916.0,-289130462.0,289130462.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,TOTAL MAROC,2024,2025,444872652.0,466189051.0,21316399.0,21316399.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Unimer,2024,2025,1828143.0,6190569.0,4362426.0,4362426.0
+structurel_sur_echantillon_etendu,Mediane_historique_entreprise,test,Vicenne,2024,2025,365832.0,168371.0,-197461.0,197461.0
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Brasseries du Maroc,2021,2022,187647583.0,136096724.4533473,-51550858.546652704,51550858.546652704
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,PROMOPHARM,2021,2022,38972320.0,40713756.097421974,1741436.097421974,1741436.097421974
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Zellidja,2021,2022,10096.0,11122139.249777213,11112043.249777213,11112043.249777213
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Brasseries du Maroc,2022,2023,227101402.0,176016776.98758203,-51084625.01241797,51084625.01241797
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Cosumar,2022,2023,508273674.0,318220053.54753006,-190053620.45246994,190053620.45246994
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,DISTY RFA,2022,2023,2928870.0,13646587.84455292,10717717.84455292,10717717.84455292
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Lydec,2022,2023,127308324.82,76393089.23095725,-50915235.58904274,50915235.58904274
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Microdata,2022,2023,20098067.0,28720201.375310645,8622134.375310645,8622134.375310645
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,PROMOPHARM,2022,2023,30896094.0,45596517.26965511,14700423.269655108,14700423.269655108
+structurel_sur_echantillon_etendu,Regression_lineaire,validation,Unimer,2022,2023,6190569.0,18694591.404612422,12504022.404612422,12504022.404612422
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Brasseries du Maroc,2023,2024,136784750.0,240597712.77444413,103812962.77444413,103812962.77444413
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Cosumar,2023,2024,487874939.0,540494036.0044492,52619097.00444925,52619097.00444925
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Lydec,2023,2024,121000000.0,146368488.3962548,25368488.396254808,25368488.396254808
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Microdata,2023,2024,24141088.0,25711386.40621671,1570298.4062167108,1570298.4062167108
+structurel_sur_echantillon_etendu,Regression_lineaire,test,PROMOPHARM,2023,2024,33883641.0,35226398.931177974,1342757.9311779737,1342757.9311779737
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Risma,2023,2024,2509443.0,0.0,-2509443.0,2509443.0
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Unimer,2023,2024,2685482.0,5277896.690174237,2592414.690174237,2592414.690174237
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Zellidja,2023,2024,5410000.0,6022490.498808086,612490.4988080859,612490.4988080859
+structurel_sur_echantillon_etendu,Regression_lineaire,test,AFMA,2024,2025,18592000.0,27217268.15350853,8625268.153508529,8625268.153508529
+structurel_sur_echantillon_etendu,Regression_lineaire,test,AKDITAL,2024,2025,5677576.0,0.0,-5677576.0,5677576.0
+structurel_sur_echantillon_etendu,Regression_lineaire,test,ARADEI Capital,2024,2025,13486621.63,0.0,-13486621.63,13486621.63
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Atlanta,2024,2025,40561252.0,46387205.81130065,5825953.81130065,5825953.81130065
+structurel_sur_echantillon_etendu,Regression_lineaire,test,BCP,2024,2025,2167546000.0,1730969722.0759387,-436576277.9240613,436576277.9240613
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Brasseries du Maroc,2024,2025,187996812.0,144638305.7059416,-43358506.29405841,43358506.29405841
+structurel_sur_echantillon_etendu,Regression_lineaire,test,CASH PLUS S.A,2024,2025,212103010.0,193123227.30967963,-18979782.690320373,18979782.690320373
+structurel_sur_echantillon_etendu,Regression_lineaire,test,CMGP GROUP,2024,2025,373469.0,0.0,-373469.0,373469.0
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Cosumar,2024,2025,375170429.0,519178619.86023855,144008190.86023855,144008190.86023855
+structurel_sur_echantillon_etendu,Regression_lineaire,test,DELTA HOLDING S.A,2024,2025,16604015.0,6918578.051837459,-9685436.94816254,9685436.94816254
+structurel_sur_echantillon_etendu,Regression_lineaire,test,DISTY RFA,2024,2025,3737785.0,7047963.420954123,3310178.420954123,3310178.420954123
+structurel_sur_echantillon_etendu,Regression_lineaire,test,DISWAY,2024,2025,20159189.0,25036208.502490506,4877019.502490506,4877019.502490506
+structurel_sur_echantillon_etendu,Regression_lineaire,test,ENNAKL,2024,2025,77889700.83150001,62188150.59193909,-15701550.239560917,15701550.239560917
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Involys,2024,2025,157108.0,3427535.4572204202,3270427.4572204202,3270427.4572204202
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Managem,2024,2025,4321925.0,17484976.237656146,13163051.237656146,13163051.237656146
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Microdata,2024,2025,21923922.0,30267218.03722219,8343296.037222192,8343296.037222192
+structurel_sur_echantillon_etendu,Regression_lineaire,test,PROMOPHARM,2024,2025,38461011.0,38151550.05659586,-309460.9434041381,309460.9434041381
+structurel_sur_echantillon_etendu,Regression_lineaire,test,SGTM S.A,2024,2025,655609313.03,412016722.8004742,-243592590.22952574,243592590.22952574
+structurel_sur_echantillon_etendu,Regression_lineaire,test,STROC INDUSTRIE,2024,2025,893044.0,4676234.803829327,3783190.803829327,3783190.803829327
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Sonasid,2024,2025,156597905.35,84361222.25903334,-72236683.09096666,72236683.09096666
+structurel_sur_echantillon_etendu,Regression_lineaire,test,TAQA MOROCCO,2024,2025,232518075.0,249766384.7220214,17248309.7220214,17248309.7220214
+structurel_sur_echantillon_etendu,Regression_lineaire,test,TGCC S.A,2024,2025,451699378.0,183317099.53091162,-268382278.46908838,268382278.46908838
+structurel_sur_echantillon_etendu,Regression_lineaire,test,TOTAL MAROC,2024,2025,444872652.0,518107322.96198577,73234670.96198577,73234670.96198577
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Unimer,2024,2025,1828143.0,1516440.962468624,-311702.0375313759,311702.0375313759
+structurel_sur_echantillon_etendu,Regression_lineaire,test,Vicenne,2024,2025,365832.0,2898603.702232212,2532771.702232212,2532771.702232212
+structurel_sur_echantillon_etendu,Ridge,validation,Brasseries du Maroc,2021,2022,187647583.0,135892942.45614535,-51754640.543854654,51754640.543854654
+structurel_sur_echantillon_etendu,Ridge,validation,PROMOPHARM,2021,2022,38972320.0,40760019.00466201,1787699.004662007,1787699.004662007
+structurel_sur_echantillon_etendu,Ridge,validation,Zellidja,2021,2022,10096.0,11256540.540510237,11246444.540510237,11246444.540510237
+structurel_sur_echantillon_etendu,Ridge,validation,Brasseries du Maroc,2022,2023,227101402.0,175678185.29320526,-51423216.70679474,51423216.70679474
+structurel_sur_echantillon_etendu,Ridge,validation,Cosumar,2022,2023,508273674.0,317432767.1521425,-190840906.84785748,190840906.84785748
+structurel_sur_echantillon_etendu,Ridge,validation,DISTY RFA,2022,2023,2928870.0,13772144.407197878,10843274.407197878,10843274.407197878
+structurel_sur_echantillon_etendu,Ridge,validation,Lydec,2022,2023,127308324.82,76145104.0675402,-51163220.752459794,51163220.752459794
+structurel_sur_echantillon_etendu,Ridge,validation,Microdata,2022,2023,20098067.0,28779785.95546128,8681718.955461279,8681718.955461279
+structurel_sur_echantillon_etendu,Ridge,validation,PROMOPHARM,2022,2023,30896094.0,45635843.50949468,14739749.509494677,14739749.509494677
+structurel_sur_echantillon_etendu,Ridge,validation,Unimer,2022,2023,6190569.0,18875378.674593806,12684809.674593806,12684809.674593806
+structurel_sur_echantillon_etendu,Ridge,test,Brasseries du Maroc,2023,2024,136784750.0,240218663.83731824,103433913.83731824,103433913.83731824
+structurel_sur_echantillon_etendu,Ridge,test,Cosumar,2023,2024,487874939.0,539399927.7043083,51524988.70430827,51524988.70430827
+structurel_sur_echantillon_etendu,Ridge,test,Lydec,2023,2024,121000000.0,146028126.73742074,25028126.737420738,25028126.737420738
+structurel_sur_echantillon_etendu,Ridge,test,Microdata,2023,2024,24141088.0,25764226.809042156,1623138.8090421557,1623138.8090421557
+structurel_sur_echantillon_etendu,Ridge,test,PROMOPHARM,2023,2024,33883641.0,35293167.28668083,1409526.2866808325,1409526.2866808325
+structurel_sur_echantillon_etendu,Ridge,test,Risma,2023,2024,2509443.0,0.0,-2509443.0,2509443.0
+structurel_sur_echantillon_etendu,Ridge,test,Unimer,2023,2024,2685482.0,5469663.128309682,2784181.128309682,2784181.128309682
+structurel_sur_echantillon_etendu,Ridge,test,Zellidja,2023,2024,5410000.0,6127845.275013775,717845.2750137746,717845.2750137746
+structurel_sur_echantillon_etendu,Ridge,test,AFMA,2024,2025,18592000.0,27274699.494877204,8682699.494877204,8682699.494877204
+structurel_sur_echantillon_etendu,Ridge,test,AKDITAL,2024,2025,5677576.0,0.0,-5677576.0,5677576.0
+structurel_sur_echantillon_etendu,Ridge,test,ARADEI Capital,2024,2025,13486621.63,0.0,-13486621.63,13486621.63
+structurel_sur_echantillon_etendu,Ridge,test,Atlanta,2024,2025,40561252.0,46639821.732922494,6078569.732922494,6078569.732922494
+structurel_sur_echantillon_etendu,Ridge,test,BCP,2024,2025,2167546000.0,1728603786.420376,-438942213.57962394,438942213.57962394
+structurel_sur_echantillon_etendu,Ridge,test,Brasseries du Maroc,2024,2025,187996812.0,144492317.23343354,-43504494.766566455,43504494.766566455
+structurel_sur_echantillon_etendu,Ridge,test,CASH PLUS S.A,2024,2025,212103010.0,192779235.511345,-19323774.488655,19323774.488655
+structurel_sur_echantillon_etendu,Ridge,test,CMGP GROUP,2024,2025,373469.0,0.0,-373469.0,373469.0
+structurel_sur_echantillon_etendu,Ridge,test,Cosumar,2024,2025,375170429.0,518129781.7801796,142959352.78017962,142959352.78017962
+structurel_sur_echantillon_etendu,Ridge,test,DELTA HOLDING S.A,2024,2025,16604015.0,7131116.941918641,-9472898.058081359,9472898.058081359
+structurel_sur_echantillon_etendu,Ridge,test,DISTY RFA,2024,2025,3737785.0,7152150.403056428,3414365.403056428,3414365.403056428
+structurel_sur_echantillon_etendu,Ridge,test,DISWAY,2024,2025,20159189.0,25106232.747896746,4947043.747896746,4947043.747896746
+structurel_sur_echantillon_etendu,Ridge,test,ENNAKL,2024,2025,77889700.83150001,62157298.17178747,-15732402.659712538,15732402.659712538
+structurel_sur_echantillon_etendu,Ridge,test,Involys,2024,2025,157108.0,3549729.786991656,3392621.786991656,3392621.786991656
+structurel_sur_echantillon_etendu,Ridge,test,Managem,2024,2025,4321925.0,17930713.266237363,13608788.266237363,13608788.266237363
+structurel_sur_echantillon_etendu,Ridge,test,Microdata,2024,2025,21923922.0,30305065.941100746,8381143.941100746,8381143.941100746
+structurel_sur_echantillon_etendu,Ridge,test,PROMOPHARM,2024,2025,38461011.0,38216670.65450151,-244340.34549848735,244340.34549848735
+structurel_sur_echantillon_etendu,Ridge,test,SGTM S.A,2024,2025,655609313.03,410987319.6833812,-244621993.34661877,244621993.34661877
+structurel_sur_echantillon_etendu,Ridge,test,STROC INDUSTRIE,2024,2025,893044.0,4786671.063035548,3893627.0630355477,3893627.0630355477
+structurel_sur_echantillon_etendu,Ridge,test,Sonasid,2024,2025,156597905.35,84263974.85533786,-72333930.49466214,72333930.49466214
+structurel_sur_echantillon_etendu,Ridge,test,TAQA MOROCCO,2024,2025,232518075.0,249498209.2381094,16980134.23810941,16980134.23810941
+structurel_sur_echantillon_etendu,Ridge,test,TGCC S.A,2024,2025,451699378.0,182897579.11988714,-268801798.8801129,268801798.8801129
+structurel_sur_echantillon_etendu,Ridge,test,TOTAL MAROC,2024,2025,444872652.0,516742349.8155712,71869697.81557119,71869697.81557119
+structurel_sur_echantillon_etendu,Ridge,test,Unimer,2024,2025,1828143.0,1717662.8414396197,-110480.15856038034,110480.15856038034
+structurel_sur_echantillon_etendu,Ridge,test,Vicenne,2024,2025,365832.0,3031233.7948934287,2665401.7948934287,2665401.7948934287
+structurel_sur_echantillon_etendu,Lasso,validation,Brasseries du Maroc,2021,2022,187647583.0,134332903.1492414,-53314679.85075861,53314679.85075861
+structurel_sur_echantillon_etendu,Lasso,validation,PROMOPHARM,2021,2022,38972320.0,38127773.57719227,-844546.4228077307,844546.4228077307
+structurel_sur_echantillon_etendu,Lasso,validation,Zellidja,2021,2022,10096.0,8546354.830728978,8536258.830728978,8536258.830728978
+structurel_sur_echantillon_etendu,Lasso,validation,Brasseries du Maroc,2022,2023,227101402.0,172921858.13076818,-54179543.86923182,54179543.86923182
+structurel_sur_echantillon_etendu,Lasso,validation,Cosumar,2022,2023,508273674.0,317707055.235506,-190566618.764494,190566618.764494
+structurel_sur_echantillon_etendu,Lasso,validation,DISTY RFA,2022,2023,2928870.0,11325500.175202906,8396630.175202906,8396630.175202906
+structurel_sur_echantillon_etendu,Lasso,validation,Lydec,2022,2023,127308324.82,78529494.74508864,-48778830.074911356,48778830.074911356
+structurel_sur_echantillon_etendu,Lasso,validation,Microdata,2022,2023,20098067.0,26026479.756552897,5928412.756552897,5928412.756552897
+structurel_sur_echantillon_etendu,Lasso,validation,PROMOPHARM,2022,2023,30896094.0,42989026.05799502,12092932.057995021,12092932.057995021
+structurel_sur_echantillon_etendu,Lasso,validation,Unimer,2022,2023,6190569.0,19780152.376666553,13589583.376666553,13589583.376666553
+structurel_sur_echantillon_etendu,Lasso,test,Brasseries du Maroc,2023,2024,136784750.0,218064028.26201952,81279278.26201952,81279278.26201952
+structurel_sur_echantillon_etendu,Lasso,test,Cosumar,2023,2024,487874939.0,475255443.39794385,-12619495.602056146,12619495.602056146
+structurel_sur_echantillon_etendu,Lasso,test,Lydec,2023,2024,121000000.0,126712960.88690417,5712960.886904165,5712960.886904165
+structurel_sur_echantillon_etendu,Lasso,test,Microdata,2023,2024,24141088.0,29269514.92871373,5128426.9287137315,5128426.9287137315
+structurel_sur_echantillon_etendu,Lasso,test,PROMOPHARM,2023,2024,33883641.0,39529010.07162015,5645369.071620151,5645369.071620151
+structurel_sur_echantillon_etendu,Lasso,test,Risma,2023,2024,2509443.0,15878008.702845857,13368565.702845857,13368565.702845857
+structurel_sur_echantillon_etendu,Lasso,test,Unimer,2023,2024,2685482.0,16854842.13422458,14169360.134224579,14169360.134224579
+structurel_sur_echantillon_etendu,Lasso,test,Zellidja,2023,2024,5410000.0,12713061.011824027,7303061.011824027,7303061.011824027
+structurel_sur_echantillon_etendu,Lasso,test,AFMA,2024,2025,18592000.0,31025610.514781386,12433610.514781386,12433610.514781386
+structurel_sur_echantillon_etendu,Lasso,test,AKDITAL,2024,2025,5677576.0,14212454.510614961,8534878.510614961,8534878.510614961
+structurel_sur_echantillon_etendu,Lasso,test,ARADEI Capital,2024,2025,13486621.63,17274260.21113894,3787638.5811389405,3787638.5811389405
+structurel_sur_echantillon_etendu,Lasso,test,Atlanta,2024,2025,40561252.0,61046720.11777044,20485468.11777044,20485468.11777044
+structurel_sur_echantillon_etendu,Lasso,test,BCP,2024,2025,2167546000.0,1584159764.4177043,-583386235.5822957,583386235.5822957
+structurel_sur_echantillon_etendu,Lasso,test,Brasseries du Maroc,2024,2025,187996812.0,136048351.97714263,-51948460.02285737,51948460.02285737
+structurel_sur_echantillon_etendu,Lasso,test,CASH PLUS S.A,2024,2025,212103010.0,172917003.75592795,-39186006.24407205,39186006.24407205
+structurel_sur_echantillon_etendu,Lasso,test,CMGP GROUP,2024,2025,373469.0,11278209.247579165,10904740.247579165,10904740.247579165
+structurel_sur_echantillon_etendu,Lasso,test,Cosumar,2024,2025,375170429.0,456663702.0188929,81493273.01889288,81493273.01889288
+structurel_sur_echantillon_etendu,Lasso,test,DELTA HOLDING S.A,2024,2025,16604015.0,19638767.214762248,3034752.214762248,3034752.214762248
+structurel_sur_echantillon_etendu,Lasso,test,DISTY RFA,2024,2025,3737785.0,13656404.256032698,9918619.256032698,9918619.256032698
+structurel_sur_echantillon_etendu,Lasso,test,DISWAY,2024,2025,20159189.0,29585807.199858353,9426618.199858353,9426618.199858353
+structurel_sur_echantillon_etendu,Lasso,test,ENNAKL,2024,2025,77889700.83150001,60740391.46918021,-17149309.362319797,17149309.362319797
+structurel_sur_echantillon_etendu,Lasso,test,Involys,2024,2025,157108.0,11084414.838715777,10927306.838715777,10927306.838715777
+structurel_sur_echantillon_etendu,Lasso,test,Managem,2024,2025,4321925.0,43260159.566132896,38938234.566132896,38938234.566132896
+structurel_sur_echantillon_etendu,Lasso,test,Microdata,2024,2025,21923922.0,32941075.655902132,11017153.655902132,11017153.655902132
+structurel_sur_echantillon_etendu,Lasso,test,PROMOPHARM,2024,2025,38461011.0,42345165.682598986,3884154.6825989857,3884154.6825989857
+structurel_sur_echantillon_etendu,Lasso,test,SGTM S.A,2024,2025,655609313.03,351296292.41369236,-304313020.6163076,304313020.6163076
+structurel_sur_echantillon_etendu,Lasso,test,STROC INDUSTRIE,2024,2025,893044.0,11693381.892813548,10800337.892813548,10800337.892813548
+structurel_sur_echantillon_etendu,Lasso,test,Sonasid,2024,2025,156597905.35,79029760.37523097,-77568144.97476903,77568144.97476903
+structurel_sur_echantillon_etendu,Lasso,test,TAQA MOROCCO,2024,2025,232518075.0,233351883.23587203,833808.2358720303,833808.2358720303
+structurel_sur_echantillon_etendu,Lasso,test,TGCC S.A,2024,2025,451699378.0,158911638.4776653,-292787739.5223347,292787739.5223347
+structurel_sur_echantillon_etendu,Lasso,test,TOTAL MAROC,2024,2025,444872652.0,437803616.53252363,-7069035.467476368,7069035.467476368
+structurel_sur_echantillon_etendu,Lasso,test,Unimer,2024,2025,1828143.0,13657315.419975162,11829172.419975162,11829172.419975162
+structurel_sur_echantillon_etendu,Lasso,test,Vicenne,2024,2025,365832.0,11148214.177668303,10782382.177668303,10782382.177668303
+structurel_sur_echantillon_etendu,ElasticNet,validation,Brasseries du Maroc,2021,2022,187647583.0,135942424.69307792,-51705158.30692208,51705158.30692208
+structurel_sur_echantillon_etendu,ElasticNet,validation,PROMOPHARM,2021,2022,38972320.0,40747262.04522271,1774942.045222707,1774942.045222707
+structurel_sur_echantillon_etendu,ElasticNet,validation,Zellidja,2021,2022,10096.0,11222051.766020462,11211955.766020462,11211955.766020462
+structurel_sur_echantillon_etendu,ElasticNet,validation,Brasseries du Maroc,2022,2023,227101402.0,175760512.6481732,-51340889.35182679,51340889.35182679
+structurel_sur_echantillon_etendu,ElasticNet,validation,Cosumar,2022,2023,508273674.0,317625298.2838303,-190648375.71616971,190648375.71616971
+structurel_sur_echantillon_etendu,ElasticNet,validation,DISTY RFA,2022,2023,2928870.0,13739890.913865931,10811020.913865931,10811020.913865931
+structurel_sur_echantillon_etendu,ElasticNet,validation,Lydec,2022,2023,127308324.82,76203939.56554787,-51104385.254452124,51104385.254452124
+structurel_sur_echantillon_etendu,ElasticNet,validation,Microdata,2022,2023,20098067.0,28763477.709395766,8665410.709395766,8665410.709395766
+structurel_sur_echantillon_etendu,ElasticNet,validation,PROMOPHARM,2022,2023,30896094.0,45624800.98976602,14728706.989766017,14728706.989766017
+structurel_sur_echantillon_etendu,ElasticNet,validation,Unimer,2022,2023,6190569.0,18831122.983551025,12640553.983551025,12640553.983551025
+structurel_sur_echantillon_etendu,ElasticNet,test,Brasseries du Maroc,2023,2024,136784750.0,240228823.04698545,103444073.04698545,103444073.04698545
+structurel_sur_echantillon_etendu,ElasticNet,test,Cosumar,2023,2024,487874939.0,539427899.3831072,51552960.383107185,51552960.383107185
+structurel_sur_echantillon_etendu,ElasticNet,test,Lydec,2023,2024,121000000.0,146032672.21769875,25032672.217698753,25032672.217698753
+structurel_sur_echantillon_etendu,ElasticNet,test,Microdata,2023,2024,24141088.0,25757569.239924215,1616481.2399242148,1616481.2399242148
+structurel_sur_echantillon_etendu,ElasticNet,test,PROMOPHARM,2023,2024,33883641.0,35287747.804650925,1404106.804650925,1404106.804650925
+structurel_sur_echantillon_etendu,ElasticNet,test,Risma,2023,2024,2509443.0,0.0,-2509443.0,2509443.0
+structurel_sur_echantillon_etendu,ElasticNet,test,Unimer,2023,2024,2685482.0,5469847.293464132,2784365.2934641317,2784365.2934641317
+structurel_sur_echantillon_etendu,ElasticNet,test,Zellidja,2023,2024,5410000.0,6120081.073445693,710081.0734456927,710081.0734456927
+structurel_sur_echantillon_etendu,ElasticNet,test,AFMA,2024,2025,18592000.0,27267594.842885055,8675594.842885055,8675594.842885055
+structurel_sur_echantillon_etendu,ElasticNet,test,AKDITAL,2024,2025,5677576.0,0.0,-5677576.0,5677576.0
+structurel_sur_echantillon_etendu,ElasticNet,test,ARADEI Capital,2024,2025,13486621.63,0.0,-13486621.63,13486621.63
+structurel_sur_echantillon_etendu,ElasticNet,test,Atlanta,2024,2025,40561252.0,46655321.61611956,6094069.616119564,6094069.616119564
+structurel_sur_echantillon_etendu,ElasticNet,test,BCP,2024,2025,2167546000.0,1728825249.7536817,-438720750.24631834,438720750.24631834
+structurel_sur_echantillon_etendu,ElasticNet,test,Brasseries du Maroc,2024,2025,187996812.0,144498458.3286277,-43498353.671372294,43498353.671372294
+structurel_sur_echantillon_etendu,ElasticNet,test,CASH PLUS S.A,2024,2025,212103010.0,192778990.26316142,-19324019.73683858,19324019.73683858
+structurel_sur_echantillon_etendu,ElasticNet,test,CMGP GROUP,2024,2025,373469.0,0.0,-373469.0,373469.0
+structurel_sur_echantillon_etendu,ElasticNet,test,Cosumar,2024,2025,375170429.0,518157154.3367013,142986725.33670127,142986725.33670127
+structurel_sur_echantillon_etendu,ElasticNet,test,DELTA HOLDING S.A,2024,2025,16604015.0,7133044.542013161,-9470970.45798684,9470970.45798684
+structurel_sur_echantillon_etendu,ElasticNet,test,DISTY RFA,2024,2025,3737785.0,7144984.200497836,3407199.200497836,3407199.200497836
+structurel_sur_echantillon_etendu,ElasticNet,test,DISWAY,2024,2025,20159189.0,25101484.886959635,4942295.886959635,4942295.886959635
+structurel_sur_echantillon_etendu,ElasticNet,test,ENNAKL,2024,2025,77889700.83150001,62153529.04214859,-15736171.789351419,15736171.789351419
+structurel_sur_echantillon_etendu,ElasticNet,test,Involys,2024,2025,157108.0,3542085.6787399426,3384977.6787399426,3384977.6787399426
+structurel_sur_echantillon_etendu,ElasticNet,test,Managem,2024,2025,4321925.0,17958520.795438796,13636595.795438796,13636595.795438796
+structurel_sur_echantillon_etendu,ElasticNet,test,Microdata,2024,2025,21923922.0,30298571.014504768,8374649.014504768,8374649.014504768
+structurel_sur_echantillon_etendu,ElasticNet,test,PROMOPHARM,2024,2025,38461011.0,38211473.51497939,-249537.4850206077,249537.4850206077
+structurel_sur_echantillon_etendu,ElasticNet,test,SGTM S.A,2024,2025,655609313.03,411003310.26157665,-244606002.76842332,244606002.76842332
+structurel_sur_echantillon_etendu,ElasticNet,test,STROC INDUSTRIE,2024,2025,893044.0,4776048.64624875,3883004.6462487504,3883004.6462487504
+structurel_sur_echantillon_etendu,ElasticNet,test,Sonasid,2024,2025,156597905.35,84263527.72879875,-72334377.62120125,72334377.62120125
+structurel_sur_echantillon_etendu,ElasticNet,test,TAQA MOROCCO,2024,2025,232518075.0,249531692.0894439,17013617.089443892,17013617.089443892
+structurel_sur_echantillon_etendu,ElasticNet,test,TGCC S.A,2024,2025,451699378.0,182901066.37572587,-268798311.62427413,268798311.62427413
+structurel_sur_echantillon_etendu,ElasticNet,test,TOTAL MAROC,2024,2025,444872652.0,516754915.84178007,71882263.84178007,71882263.84178007
+structurel_sur_echantillon_etendu,ElasticNet,test,Unimer,2024,2025,1828143.0,1717582.4678951874,-110560.53210481256,110560.53210481256
+structurel_sur_echantillon_etendu,ElasticNet,test,Vicenne,2024,2025,365832.0,3024410.4216955155,2658578.4216955155,2658578.4216955155
+structurel_sur_echantillon_etendu,RandomForest,validation,Brasseries du Maroc,2021,2022,187647583.0,141135473.0895729,-46512109.91042709,46512109.91042709
+structurel_sur_echantillon_etendu,RandomForest,validation,PROMOPHARM,2021,2022,38972320.0,42188572.65189911,3216252.651899107,3216252.651899107
+structurel_sur_echantillon_etendu,RandomForest,validation,Zellidja,2021,2022,10096.0,7754244.8128161775,7744148.8128161775,7744148.8128161775
+structurel_sur_echantillon_etendu,RandomForest,validation,Brasseries du Maroc,2022,2023,227101402.0,210654497.93335772,-16446904.066642284,16446904.066642284
+structurel_sur_echantillon_etendu,RandomForest,validation,Cosumar,2022,2023,508273674.0,558554110.7999499,50280436.799949884,50280436.799949884
+structurel_sur_echantillon_etendu,RandomForest,validation,DISTY RFA,2022,2023,2928870.0,7615628.935407568,4686758.935407568,4686758.935407568
+structurel_sur_echantillon_etendu,RandomForest,validation,Lydec,2022,2023,127308324.82,115305970.75402677,-12002354.065973222,12002354.065973222
+structurel_sur_echantillon_etendu,RandomForest,validation,Microdata,2022,2023,20098067.0,27625459.252038762,7527392.252038762,7527392.252038762
+structurel_sur_echantillon_etendu,RandomForest,validation,PROMOPHARM,2022,2023,30896094.0,44133057.03586105,13236963.035861053,13236963.035861053
+structurel_sur_echantillon_etendu,RandomForest,validation,Unimer,2022,2023,6190569.0,12816025.667816753,6625456.667816753,6625456.667816753
+structurel_sur_echantillon_etendu,RandomForest,test,Brasseries du Maroc,2023,2024,136784750.0,284329312.9331702,147544562.9331702,147544562.9331702
+structurel_sur_echantillon_etendu,RandomForest,test,Cosumar,2023,2024,487874939.0,613572375.0732435,125697436.0732435,125697436.0732435
+structurel_sur_echantillon_etendu,RandomForest,test,Lydec,2023,2024,121000000.0,153018890.1206865,32018890.1206865,32018890.1206865
+structurel_sur_echantillon_etendu,RandomForest,test,Microdata,2023,2024,24141088.0,24955532.10916289,814444.1091628894,814444.1091628894
+structurel_sur_echantillon_etendu,RandomForest,test,PROMOPHARM,2023,2024,33883641.0,31243533.17042218,-2640107.8295778185,2640107.8295778185
+structurel_sur_echantillon_etendu,RandomForest,test,Risma,2023,2024,2509443.0,9449363.31637888,6939920.31637888,6939920.31637888
+structurel_sur_echantillon_etendu,RandomForest,test,Unimer,2023,2024,2685482.0,8674893.68769058,5989411.68769058,5989411.68769058
+structurel_sur_echantillon_etendu,RandomForest,test,Zellidja,2023,2024,5410000.0,5154104.876134506,-255895.12386549357,255895.12386549357
+structurel_sur_echantillon_etendu,RandomForest,test,AFMA,2024,2025,18592000.0,24507419.741380468,5915419.741380468,5915419.741380468
+structurel_sur_echantillon_etendu,RandomForest,test,AKDITAL,2024,2025,5677576.0,7203102.525401079,1525526.525401079,1525526.525401079
+structurel_sur_echantillon_etendu,RandomForest,test,ARADEI Capital,2024,2025,13486621.63,9779348.2446817,-3707273.3853183016,3707273.3853183016
+structurel_sur_echantillon_etendu,RandomForest,test,Atlanta,2024,2025,40561252.0,47650474.742607325,7089222.742607325,7089222.742607325
+structurel_sur_echantillon_etendu,RandomForest,test,BCP,2024,2025,2167546000.0,621639583.1863669,-1545906416.813633,1545906416.813633
+structurel_sur_echantillon_etendu,RandomForest,test,Brasseries du Maroc,2024,2025,187996812.0,144718724.1556105,-43278087.8443895,43278087.8443895
+structurel_sur_echantillon_etendu,RandomForest,test,CASH PLUS S.A,2024,2025,212103010.0,156020119.015853,-56082890.98414701,56082890.98414701
+structurel_sur_echantillon_etendu,RandomForest,test,CMGP GROUP,2024,2025,373469.0,7277213.804395271,6903744.804395271,6903744.804395271
+structurel_sur_echantillon_etendu,RandomForest,test,Cosumar,2024,2025,375170429.0,613572375.0732435,238401946.0732435,238401946.0732435
+structurel_sur_echantillon_etendu,RandomForest,test,DELTA HOLDING S.A,2024,2025,16604015.0,8894722.722603334,-7709292.277396666,7709292.277396666
+structurel_sur_echantillon_etendu,RandomForest,test,DISTY RFA,2024,2025,3737785.0,4632501.261477387,894716.2614773866,894716.2614773866
+structurel_sur_echantillon_etendu,RandomForest,test,DISWAY,2024,2025,20159189.0,29402103.623765443,9242914.623765443,9242914.623765443
+structurel_sur_echantillon_etendu,RandomForest,test,ENNAKL,2024,2025,77889700.83150001,49815743.442533426,-28073957.388966583,28073957.388966583
+structurel_sur_echantillon_etendu,RandomForest,test,Involys,2024,2025,157108.0,4791358.317312479,4634250.317312479,4634250.317312479
+structurel_sur_echantillon_etendu,RandomForest,test,Managem,2024,2025,4321925.0,54999918.68847745,50677993.68847745,50677993.68847745
+structurel_sur_echantillon_etendu,RandomForest,test,Microdata,2024,2025,21923922.0,26909352.90780294,4985430.907802939,4985430.907802939
+structurel_sur_echantillon_etendu,RandomForest,test,PROMOPHARM,2024,2025,38461011.0,39825205.30919258,1364194.309192583,1364194.309192583
+structurel_sur_echantillon_etendu,RandomForest,test,SGTM S.A,2024,2025,655609313.03,610098272.8237044,-45511040.20629561,45511040.20629561
+structurel_sur_echantillon_etendu,RandomForest,test,STROC INDUSTRIE,2024,2025,893044.0,5096709.235841549,4203665.235841549,4203665.235841549
+structurel_sur_echantillon_etendu,RandomForest,test,Sonasid,2024,2025,156597905.35,90381218.62196378,-66216686.72803621,66216686.72803621
+structurel_sur_echantillon_etendu,RandomForest,test,TAQA MOROCCO,2024,2025,232518075.0,327700066.34453225,95181991.34453225,95181991.34453225
+structurel_sur_echantillon_etendu,RandomForest,test,TGCC S.A,2024,2025,451699378.0,167089860.8342068,-284609517.1657932,284609517.1657932
+structurel_sur_echantillon_etendu,RandomForest,test,TOTAL MAROC,2024,2025,444872652.0,610623240.1486827,165750588.1486827,165750588.1486827
+structurel_sur_echantillon_etendu,RandomForest,test,Unimer,2024,2025,1828143.0,7073176.848425707,5245033.848425707,5245033.848425707
+structurel_sur_echantillon_etendu,RandomForest,test,Vicenne,2024,2025,365832.0,4802746.114512479,4436914.114512479,4436914.114512479
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Brasseries du Maroc,2021,2022,187647583.0,142152881.13502303,-45494701.86497697,45494701.86497697
+structurel_sur_echantillon_etendu,ExtraTrees,validation,PROMOPHARM,2021,2022,38972320.0,34870719.01898205,-4101600.981017947,4101600.981017947
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Zellidja,2021,2022,10096.0,12744898.925428221,12734802.925428221,12734802.925428221
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Brasseries du Maroc,2022,2023,227101402.0,167655323.71852136,-59446078.28147864,59446078.28147864
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Cosumar,2022,2023,508273674.0,314552474.3242504,-193721199.6757496,193721199.6757496
+structurel_sur_echantillon_etendu,ExtraTrees,validation,DISTY RFA,2022,2023,2928870.0,13254647.455377402,10325777.455377402,10325777.455377402
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Lydec,2022,2023,127308324.82,112874508.16811895,-14433816.65188104,14433816.65188104
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Microdata,2022,2023,20098067.0,20601753.793131296,503686.7931312956,503686.7931312956
+structurel_sur_echantillon_etendu,ExtraTrees,validation,PROMOPHARM,2022,2023,30896094.0,37836435.54868537,6940341.548685372,6940341.548685372
+structurel_sur_echantillon_etendu,ExtraTrees,validation,Unimer,2022,2023,6190569.0,22407871.662224874,16217302.662224874,16217302.662224874
+structurel_sur_echantillon_etendu,ExtraTrees,test,Brasseries du Maroc,2023,2024,136784750.0,241303885.09892577,104519135.09892577,104519135.09892577
+structurel_sur_echantillon_etendu,ExtraTrees,test,Cosumar,2023,2024,487874939.0,428765448.49479425,-59109490.50520575,59109490.50520575
+structurel_sur_echantillon_etendu,ExtraTrees,test,Lydec,2023,2024,121000000.0,149845765.5897764,28845765.589776397,28845765.589776397
+structurel_sur_echantillon_etendu,ExtraTrees,test,Microdata,2023,2024,24141088.0,21391875.163325403,-2749212.836674597,2749212.836674597
+structurel_sur_echantillon_etendu,ExtraTrees,test,PROMOPHARM,2023,2024,33883641.0,32870632.065940913,-1013008.9340590872,1013008.9340590872
+structurel_sur_echantillon_etendu,ExtraTrees,test,Risma,2023,2024,2509443.0,28045977.460475884,25536534.460475884,25536534.460475884
+structurel_sur_echantillon_etendu,ExtraTrees,test,Unimer,2023,2024,2685482.0,14500647.374495989,11815165.374495989,11815165.374495989
+structurel_sur_echantillon_etendu,ExtraTrees,test,Zellidja,2023,2024,5410000.0,6837312.104068017,1427312.1040680166,1427312.1040680166
+structurel_sur_echantillon_etendu,ExtraTrees,test,AFMA,2024,2025,18592000.0,21023074.566617128,2431074.5666171275,2431074.5666171275
+structurel_sur_echantillon_etendu,ExtraTrees,test,AKDITAL,2024,2025,5677576.0,28876332.373501547,23198756.373501547,23198756.373501547
+structurel_sur_echantillon_etendu,ExtraTrees,test,ARADEI Capital,2024,2025,13486621.63,47837358.004548065,34350736.37454806,34350736.37454806
+structurel_sur_echantillon_etendu,ExtraTrees,test,Atlanta,2024,2025,40561252.0,95285812.69917816,54724560.69917816,54724560.69917816
+structurel_sur_echantillon_etendu,ExtraTrees,test,BCP,2024,2025,2167546000.0,853697250.4386145,-1313848749.5613856,1313848749.5613856
+structurel_sur_echantillon_etendu,ExtraTrees,test,Brasseries du Maroc,2024,2025,187996812.0,159444875.41331047,-28551936.58668953,28551936.58668953
+structurel_sur_echantillon_etendu,ExtraTrees,test,CASH PLUS S.A,2024,2025,212103010.0,133080757.02136229,-79022252.97863771,79022252.97863771
+structurel_sur_echantillon_etendu,ExtraTrees,test,CMGP GROUP,2024,2025,373469.0,25863526.40135228,25490057.40135228,25490057.40135228
+structurel_sur_echantillon_etendu,ExtraTrees,test,Cosumar,2024,2025,375170429.0,428774883.56125426,53604454.56125426,53604454.56125426
+structurel_sur_echantillon_etendu,ExtraTrees,test,DELTA HOLDING S.A,2024,2025,16604015.0,17825237.142857675,1221222.1428576745,1221222.1428576745
+structurel_sur_echantillon_etendu,ExtraTrees,test,DISTY RFA,2024,2025,3737785.0,6177496.085274688,2439711.085274688,2439711.085274688
+structurel_sur_echantillon_etendu,ExtraTrees,test,DISWAY,2024,2025,20159189.0,29951452.725069217,9792263.725069217,9792263.725069217
+structurel_sur_echantillon_etendu,ExtraTrees,test,ENNAKL,2024,2025,77889700.83150001,57101758.925716735,-20787941.905783273,20787941.905783273
+structurel_sur_echantillon_etendu,ExtraTrees,test,Involys,2024,2025,157108.0,3507579.085521321,3350471.085521321,3350471.085521321
+structurel_sur_echantillon_etendu,ExtraTrees,test,Managem,2024,2025,4321925.0,172479809.1424016,168157884.1424016,168157884.1424016
+structurel_sur_echantillon_etendu,ExtraTrees,test,Microdata,2024,2025,21923922.0,22885030.793481737,961108.7934817374,961108.7934817374
+structurel_sur_echantillon_etendu,ExtraTrees,test,PROMOPHARM,2024,2025,38461011.0,36188595.21142624,-2272415.788573757,2272415.788573757
+structurel_sur_echantillon_etendu,ExtraTrees,test,SGTM S.A,2024,2025,655609313.03,398678023.29452455,-256931289.73547542,256931289.73547542
+structurel_sur_echantillon_etendu,ExtraTrees,test,STROC INDUSTRIE,2024,2025,893044.0,5393179.610692695,4500135.610692695,4500135.610692695
+structurel_sur_echantillon_etendu,ExtraTrees,test,Sonasid,2024,2025,156597905.35,102973662.34175003,-53624243.00824997,53624243.00824997
+structurel_sur_echantillon_etendu,ExtraTrees,test,TAQA MOROCCO,2024,2025,232518075.0,363726272.96057177,131208197.96057177,131208197.96057177
+structurel_sur_echantillon_etendu,ExtraTrees,test,TGCC S.A,2024,2025,451699378.0,164429384.10725662,-287269993.89274335,287269993.89274335
+structurel_sur_echantillon_etendu,ExtraTrees,test,TOTAL MAROC,2024,2025,444872652.0,466601040.21244884,21728388.212448835,21728388.212448835
+structurel_sur_echantillon_etendu,ExtraTrees,test,Unimer,2024,2025,1828143.0,12130681.791221311,10302538.791221311,10302538.791221311
+structurel_sur_echantillon_etendu,ExtraTrees,test,Vicenne,2024,2025,365832.0,3988659.3403344858,3622827.3403344858,3622827.3403344858
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Brasseries du Maroc,2021,2022,187647583.0,138918175.19890234,-48729407.80109766,48729407.80109766
+structurel_sur_echantillon_etendu,GradientBoosting,validation,PROMOPHARM,2021,2022,38972320.0,34446844.996723026,-4525475.003276974,4525475.003276974
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Zellidja,2021,2022,10096.0,5736934.693825045,5726838.693825045,5726838.693825045
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Brasseries du Maroc,2022,2023,227101402.0,216326066.11423036,-10775335.885769635,10775335.885769635
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Cosumar,2022,2023,508273674.0,331092895.3656863,-177180778.6343137,177180778.6343137
+structurel_sur_echantillon_etendu,GradientBoosting,validation,DISTY RFA,2022,2023,2928870.0,5736934.693825045,2808064.6938250447,2808064.6938250447
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Lydec,2022,2023,127308324.82,81166700.80012889,-46141624.0198711,46141624.0198711
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Microdata,2022,2023,20098067.0,22601972.81378124,2503905.813781239,2503905.813781239
+structurel_sur_echantillon_etendu,GradientBoosting,validation,PROMOPHARM,2022,2023,30896094.0,34446844.996723026,3550750.996723026,3550750.996723026
+structurel_sur_echantillon_etendu,GradientBoosting,validation,Unimer,2022,2023,6190569.0,13856798.8190631,7666229.819063099,7666229.819063099
+structurel_sur_echantillon_etendu,GradientBoosting,test,Brasseries du Maroc,2023,2024,136784750.0,256061728.5819828,119276978.58198279,119276978.58198279
+structurel_sur_echantillon_etendu,GradientBoosting,test,Cosumar,2023,2024,487874939.0,482984292.8332274,-4890646.166772604,4890646.166772604
+structurel_sur_echantillon_etendu,GradientBoosting,test,Lydec,2023,2024,121000000.0,171822785.39924213,50822785.39924213,50822785.39924213
+structurel_sur_echantillon_etendu,GradientBoosting,test,Microdata,2023,2024,24141088.0,16900128.78760503,-7240959.212394971,7240959.212394971
+structurel_sur_echantillon_etendu,GradientBoosting,test,PROMOPHARM,2023,2024,33883641.0,27597220.15011826,-6286420.849881738,6286420.849881738
+structurel_sur_echantillon_etendu,GradientBoosting,test,Risma,2023,2024,2509443.0,19397335.12570902,16887892.12570902,16887892.12570902
+structurel_sur_echantillon_etendu,GradientBoosting,test,Unimer,2023,2024,2685482.0,14046270.163408056,11360788.163408056,11360788.163408056
+structurel_sur_echantillon_etendu,GradientBoosting,test,Zellidja,2023,2024,5410000.0,11097240.711644173,5687240.711644173,5687240.711644173
+structurel_sur_echantillon_etendu,GradientBoosting,test,AFMA,2024,2025,18592000.0,20236064.211490083,1644064.2114900835,1644064.2114900835
+structurel_sur_echantillon_etendu,GradientBoosting,test,AKDITAL,2024,2025,5677576.0,17115311.606478177,11437735.606478177,11437735.606478177
+structurel_sur_echantillon_etendu,GradientBoosting,test,ARADEI Capital,2024,2025,13486621.63,22346364.577472903,8859742.947472902,8859742.947472902
+structurel_sur_echantillon_etendu,GradientBoosting,test,Atlanta,2024,2025,40561252.0,50720231.61776207,10158979.617762066,10158979.617762066
+structurel_sur_echantillon_etendu,GradientBoosting,test,BCP,2024,2025,2167546000.0,475472008.0709963,-1692073991.9290037,1692073991.9290037
+structurel_sur_echantillon_etendu,GradientBoosting,test,Brasseries du Maroc,2024,2025,187996812.0,142829628.97118434,-45167183.02881566,45167183.02881566
+structurel_sur_echantillon_etendu,GradientBoosting,test,CASH PLUS S.A,2024,2025,212103010.0,132024039.46136345,-80078970.53863655,80078970.53863655
+structurel_sur_echantillon_etendu,GradientBoosting,test,CMGP GROUP,2024,2025,373469.0,10830346.730829258,10456877.730829258,10456877.730829258
+structurel_sur_echantillon_etendu,GradientBoosting,test,Cosumar,2024,2025,375170429.0,482984292.8332274,107813863.8332274,107813863.8332274
+structurel_sur_echantillon_etendu,GradientBoosting,test,DELTA HOLDING S.A,2024,2025,16604015.0,17115311.606478177,511296.606478177,511296.606478177
+structurel_sur_echantillon_etendu,GradientBoosting,test,DISTY RFA,2024,2025,3737785.0,5479281.768528274,1741496.7685282743,1741496.7685282743
+structurel_sur_echantillon_etendu,GradientBoosting,test,DISWAY,2024,2025,20159189.0,37235519.450589575,17076330.450589575,17076330.450589575
+structurel_sur_echantillon_etendu,GradientBoosting,test,ENNAKL,2024,2025,77889700.83150001,56992440.72120033,-20897260.110299677,20897260.110299677
+structurel_sur_echantillon_etendu,GradientBoosting,test,Involys,2024,2025,157108.0,2530252.3167643943,2373144.3167643943,2373144.3167643943
+structurel_sur_echantillon_etendu,GradientBoosting,test,Managem,2024,2025,4321925.0,27981515.784023,23659590.784023,23659590.784023
+structurel_sur_echantillon_etendu,GradientBoosting,test,Microdata,2024,2025,21923922.0,19030231.755238477,-2893690.244761523,2893690.244761523
+structurel_sur_echantillon_etendu,GradientBoosting,test,PROMOPHARM,2024,2025,38461011.0,34176769.34177181,-4284241.658228189,4284241.658228189
+structurel_sur_echantillon_etendu,GradientBoosting,test,SGTM S.A,2024,2025,655609313.03,489967356.04280984,-165641956.98719013,165641956.98719013
+structurel_sur_echantillon_etendu,GradientBoosting,test,STROC INDUSTRIE,2024,2025,893044.0,11097240.711644173,10204196.711644173,10204196.711644173
+structurel_sur_echantillon_etendu,GradientBoosting,test,Sonasid,2024,2025,156597905.35,81854903.51292688,-74743001.83707312,74743001.83707312
+structurel_sur_echantillon_etendu,GradientBoosting,test,TAQA MOROCCO,2024,2025,232518075.0,244805000.95745263,12286925.957452625,12286925.957452625
+structurel_sur_echantillon_etendu,GradientBoosting,test,TGCC S.A,2024,2025,451699378.0,147031062.07675147,-304668315.9232485,304668315.9232485
+structurel_sur_echantillon_etendu,GradientBoosting,test,TOTAL MAROC,2024,2025,444872652.0,489967356.04280984,45094704.042809844,45094704.042809844
+structurel_sur_echantillon_etendu,GradientBoosting,test,Unimer,2024,2025,1828143.0,14046270.163408056,12218127.163408056,12218127.163408056
+structurel_sur_echantillon_etendu,GradientBoosting,test,Vicenne,2024,2025,365832.0,2530252.3167643943,2164420.3167643943,2164420.3167643943
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Brasseries du Maroc,2021,2022,187647583.0,145554634.31659445,-42092948.68340555,42092948.68340555
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,PROMOPHARM,2021,2022,38972320.0,37678551.34185358,-1293768.6581464186,1293768.6581464186
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Zellidja,2021,2022,10096.0,15939031.715822889,15928935.715822889,15928935.715822889
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Brasseries du Maroc,2022,2023,227101402.0,189974250.66753444,-37127151.33246556,37127151.33246556
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Cosumar,2022,2023,508273674.0,568282991.7000884,60009317.70008838,60009317.70008838
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,DISTY RFA,2022,2023,2928870.0,15939031.715822889,13010161.715822889,13010161.715822889
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Lydec,2022,2023,127308324.82,191789781.40292522,64481456.58292523,64481456.58292523
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Microdata,2022,2023,20098067.0,25975575.848594163,5877508.848594163,5877508.848594163
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,PROMOPHARM,2022,2023,30896094.0,36790009.38388375,5893915.383883752,5893915.383883752
+structurel_sur_echantillon_etendu,HistGradientBoosting,validation,Unimer,2022,2023,6190569.0,18958384.39394054,12767815.393940538,12767815.393940538
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Brasseries du Maroc,2023,2024,136784750.0,233976330.37085336,97191580.37085336,97191580.37085336
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Cosumar,2023,2024,487874939.0,598399698.2767854,110524759.27678537,110524759.27678537
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Lydec,2023,2024,121000000.0,152208778.24597406,31208778.245974064,31208778.245974064
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Microdata,2023,2024,24141088.0,24507505.568831775,366417.56883177534,366417.56883177534
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,PROMOPHARM,2023,2024,33883641.0,29298594.579599958,-4585046.420400042,4585046.420400042
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Risma,2023,2024,2509443.0,21837339.060206745,19327896.060206745,19327896.060206745
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Unimer,2023,2024,2685482.0,15088548.701645503,12403066.701645503,12403066.701645503
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Zellidja,2023,2024,5410000.0,15432357.399523543,10022357.399523543,10022357.399523543
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,AFMA,2024,2025,18592000.0,24507505.568831775,5915505.568831775,5915505.568831775
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,AKDITAL,2024,2025,5677576.0,20691702.90200682,15014126.90200682,15014126.90200682
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,ARADEI Capital,2024,2025,13486621.63,24485338.867220636,10998717.237220636,10998717.237220636
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Atlanta,2024,2025,40561252.0,20757953.419136424,-19803298.580863576,19803298.580863576
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,BCP,2024,2025,2167546000.0,718658450.8992923,-1448887549.1007075,1448887549.1007075
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Brasseries du Maroc,2024,2025,187996812.0,158415931.81297398,-29580880.187026024,29580880.187026024
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,CASH PLUS S.A,2024,2025,212103010.0,143240803.99211627,-68862206.00788373,68862206.00788373
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,CMGP GROUP,2024,2025,373469.0,20691702.90200682,20318233.90200682,20318233.90200682
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Cosumar,2024,2025,375170429.0,598399698.2767854,223229269.27678537,223229269.27678537
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,DELTA HOLDING S.A,2024,2025,16604015.0,20359960.713603146,3755945.7136031464,3755945.7136031464
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,DISTY RFA,2024,2025,3737785.0,12948948.455110505,9211163.455110505,9211163.455110505
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,DISWAY,2024,2025,20159189.0,26452974.852461282,6293785.852461282,6293785.852461282
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,ENNAKL,2024,2025,77889700.83150001,50927629.45498812,-26962071.376511887,26962071.376511887
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Involys,2024,2025,157108.0,12948948.455110505,12791840.455110505,12791840.455110505
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Managem,2024,2025,4321925.0,107804370.01175591,103482445.01175591,103482445.01175591
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Microdata,2024,2025,21923922.0,27442060.79844268,5518138.79844268,5518138.79844268
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,PROMOPHARM,2024,2025,38461011.0,34629821.784768716,-3831189.2152312845,3831189.2152312845
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,SGTM S.A,2024,2025,655609313.03,581489650.5861852,-74119662.44381475,74119662.44381475
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,STROC INDUSTRIE,2024,2025,893044.0,15088548.701645503,14195504.701645503,14195504.701645503
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Sonasid,2024,2025,156597905.35,96018315.6066182,-60579589.7433818,60579589.7433818
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,TAQA MOROCCO,2024,2025,232518075.0,321005240.8095568,88487165.80955678,88487165.80955678
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,TGCC S.A,2024,2025,451699378.0,135632512.53454658,-316066865.4654534,316066865.4654534
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,TOTAL MAROC,2024,2025,444872652.0,581489650.5861852,136616998.58618522,136616998.58618522
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Unimer,2024,2025,1828143.0,15088548.701645503,13260405.701645503,13260405.701645503
+structurel_sur_echantillon_etendu,HistGradientBoosting,test,Vicenne,2024,2025,365832.0,12948948.455110505,12583116.455110505,12583116.455110505

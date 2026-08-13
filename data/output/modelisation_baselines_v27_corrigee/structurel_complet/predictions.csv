@@ -1,0 +1,393 @@
+﻿experience,modele,echelle_cible,jeu,societe,annee_t,annee_cible,is_reel,is_predit,erreur,erreur_absolue
+structurel_complet,Persistance_IS_t,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,143187529.0,-44460054.0,44460054.0
+structurel_complet,Persistance_IS_t,brute,validation,PROMOPHARM,2021,2022,38972320.0,33724820.0,-5247500.0,5247500.0
+structurel_complet,Persistance_IS_t,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,226745249.0,-53243013.0,53243013.0
+structurel_complet,Persistance_IS_t,brute,validation,Zellidja,2021,2022,10096.0,10251.0,155.0,155.0
+structurel_complet,Persistance_IS_t,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,187647583.0,-39453819.0,39453819.0
+structurel_complet,Persistance_IS_t,brute,validation,Ciments du Maroc,2022,2023,391628469.0,363846700.0,-27781769.0,27781769.0
+structurel_complet,Persistance_IS_t,brute,validation,Cosumar,2022,2023,508273674.0,349950242.0,-158323432.0,158323432.0
+structurel_complet,Persistance_IS_t,brute,validation,DISTY RFA,2022,2023,2928870.0,3197250.0,268380.0,268380.0
+structurel_complet,Persistance_IS_t,brute,validation,Lydec,2022,2023,127308324.82,80334203.0,-46974121.81999999,46974121.81999999
+structurel_complet,Persistance_IS_t,brute,validation,M2M,2022,2023,1832000.0,215923.0,-1616077.0,1616077.0
+structurel_complet,Persistance_IS_t,brute,validation,Microdata,2022,2023,20098067.0,20069301.0,-28766.0,28766.0
+structurel_complet,Persistance_IS_t,brute,validation,PROMOPHARM,2022,2023,30896094.0,38972320.0,8076226.0,8076226.0
+structurel_complet,Persistance_IS_t,brute,validation,Unimer,2022,2023,6190569.0,12400973.0,6210404.0,6210404.0
+structurel_complet,Persistance_IS_t,brute,test,Brasseries du Maroc,2023,2024,136784750.0,227101402.0,90316652.0,90316652.0
+structurel_complet,Persistance_IS_t,brute,test,Cosumar,2023,2024,487874939.0,508273674.0,20398735.0,20398735.0
+structurel_complet,Persistance_IS_t,brute,test,DISTY RFA,2023,2024,2929158.0,2928870.0,-288.0,288.0
+structurel_complet,Persistance_IS_t,brute,test,Lydec,2023,2024,121000000.0,127308324.82,6308324.819999993,6308324.819999993
+structurel_complet,Persistance_IS_t,brute,test,M2M,2023,2024,1388172.0,1832000.0,443828.0,443828.0
+structurel_complet,Persistance_IS_t,brute,test,Microdata,2023,2024,24141088.0,20098067.0,-4043021.0,4043021.0
+structurel_complet,Persistance_IS_t,brute,test,PROMOPHARM,2023,2024,33883641.0,30896094.0,-2987547.0,2987547.0
+structurel_complet,Persistance_IS_t,brute,test,Risma,2023,2024,2509443.0,2310526.23,-198916.77000000002,198916.77000000002
+structurel_complet,Persistance_IS_t,brute,test,Unimer,2023,2024,2685482.0,6190569.0,3505087.0,3505087.0
+structurel_complet,Persistance_IS_t,brute,test,Zellidja,2023,2024,5410000.0,1791000.0,-3619000.0,3619000.0
+structurel_complet,Persistance_IS_t,brute,test,AFMA,2024,2025,18592000.0,22022000.0,3430000.0,3430000.0
+structurel_complet,Persistance_IS_t,brute,test,AKDITAL,2024,2025,5677576.0,3517549.0,-2160027.0,2160027.0
+structurel_complet,Persistance_IS_t,brute,test,ARADEI Capital,2024,2025,13486621.63,5772362.0,-7714259.630000001,7714259.630000001
+structurel_complet,Persistance_IS_t,brute,test,Atlanta,2024,2025,40561252.0,54913464.0,14352212.0,14352212.0
+structurel_complet,Persistance_IS_t,brute,test,BCP,2024,2025,2167546000.0,1727506000.0,-440040000.0,440040000.0
+structurel_complet,Persistance_IS_t,brute,test,Brasseries du Maroc,2024,2025,187996812.0,136784750.0,-51212062.0,51212062.0
+structurel_complet,Persistance_IS_t,brute,test,CASH PLUS S.A,2024,2025,212103010.0,178171000.0,-33932010.0,33932010.0
+structurel_complet,Persistance_IS_t,brute,test,CMGP GROUP,2024,2025,373469.0,314457.0,-59012.0,59012.0
+structurel_complet,Persistance_IS_t,brute,test,Cosumar,2024,2025,375170429.0,487874939.0,112704510.0,112704510.0
+structurel_complet,Persistance_IS_t,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,9491501.0,-7112514.0,7112514.0
+structurel_complet,Persistance_IS_t,brute,test,DISTY RFA,2024,2025,3737785.0,2929158.0,-808627.0,808627.0
+structurel_complet,Persistance_IS_t,brute,test,DISWAY,2024,2025,20159189.0,20159189.0,0.0,0.0
+structurel_complet,Persistance_IS_t,brute,test,ENNAKL,2024,2025,77889700.83150001,54433844.05558334,-23455856.775916666,23455856.775916666
+structurel_complet,Persistance_IS_t,brute,test,Involys,2024,2025,157108.0,99982.89,-57125.11,57125.11
+structurel_complet,Persistance_IS_t,brute,test,Managem,2024,2025,4321925.0,35418275.0,31096350.0,31096350.0
+structurel_complet,Persistance_IS_t,brute,test,Microdata,2024,2025,21923922.0,24141088.0,2217166.0,2217166.0
+structurel_complet,Persistance_IS_t,brute,test,PROMOPHARM,2024,2025,38461011.0,33883641.0,-4577370.0,4577370.0
+structurel_complet,Persistance_IS_t,brute,test,SGTM S.A,2024,2025,655609313.03,374322000.0,-281287313.03,281287313.03
+structurel_complet,Persistance_IS_t,brute,test,STROC INDUSTRIE,2024,2025,893044.0,351615.0,-541429.0,541429.0
+structurel_complet,Persistance_IS_t,brute,test,Sonasid,2024,2025,156597905.35,73731175.0,-82866730.35,82866730.35
+structurel_complet,Persistance_IS_t,brute,test,TAQA MOROCCO,2024,2025,232518075.0,244285642.0,11767567.0,11767567.0
+structurel_complet,Persistance_IS_t,brute,test,TGCC S.A,2024,2025,451699378.0,162568916.0,-289130462.0,289130462.0
+structurel_complet,Persistance_IS_t,brute,test,TOTAL MAROC,2024,2025,444872652.0,466189051.0,21316399.0,21316399.0
+structurel_complet,Persistance_IS_t,brute,test,Unimer,2024,2025,1828143.0,2685482.0,857339.0,857339.0
+structurel_complet,Persistance_IS_t,brute,test,Vicenne,2024,2025,365832.0,168371.0,-197461.0,197461.0
+structurel_complet,Persistance_IS_t,brute,test,Zellidja,2024,2025,6170000.0,5410000.0,-760000.0,760000.0
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,129063613.6875,-58583969.3125,58583969.3125
+structurel_complet,Moyenne_historique_entreprise,brute,validation,PROMOPHARM,2021,2022,38972320.0,29308706.896,-9663613.103999998,9663613.103999998
+structurel_complet,Moyenne_historique_entreprise,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,226745249.0,-53243013.0,53243013.0
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Zellidja,2021,2022,10096.0,14698.0,4602.0,4602.0
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,132509729.52941176,-94591672.47058824,94591672.47058824
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Ciments du Maroc,2022,2023,391628469.0,363846700.0,-27781769.0,27781769.0
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Cosumar,2022,2023,508273674.0,290435568.85714287,-217838105.14285713,217838105.14285713
+structurel_complet,Moyenne_historique_entreprise,brute,validation,DISTY RFA,2022,2023,2928870.0,3197250.0,268380.0,268380.0
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Lydec,2022,2023,127308324.82,80334203.0,-46974121.81999999,46974121.81999999
+structurel_complet,Moyenne_historique_entreprise,brute,validation,M2M,2022,2023,1832000.0,215923.0,-1616077.0,1616077.0
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Microdata,2022,2023,20098067.0,13952514.166666666,-6145552.833333334,6145552.833333334
+structurel_complet,Moyenne_historique_entreprise,brute,validation,PROMOPHARM,2022,2023,30896094.0,29912682.715,-983411.2850000001,983411.2850000001
+structurel_complet,Moyenne_historique_entreprise,brute,validation,Unimer,2022,2023,6190569.0,12400973.0,6210404.0,6210404.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Brasseries du Maroc,2023,2024,136784750.0,137764822.44444445,980072.4444444478,980072.4444444478
+structurel_complet,Moyenne_historique_entreprise,brute,test,Cosumar,2023,2024,487874939.0,317665332.0,-170209607.0,170209607.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,DISTY RFA,2023,2024,2929158.0,3063060.0,133902.0,133902.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Lydec,2023,2024,121000000.0,103821263.91,-17178736.090000004,17178736.090000004
+structurel_complet,Moyenne_historique_entreprise,brute,test,M2M,2023,2024,1388172.0,1023961.5,-364210.5,364210.5
+structurel_complet,Moyenne_historique_entreprise,brute,test,Microdata,2023,2024,24141088.0,14830450.285714285,-9310637.714285715,9310637.714285715
+structurel_complet,Moyenne_historique_entreprise,brute,test,PROMOPHARM,2023,2024,33883641.0,29970530.43764706,-3913110.5623529404,3913110.5623529404
+structurel_complet,Moyenne_historique_entreprise,brute,test,Risma,2023,2024,2509443.0,1589175.4100000001,-920267.5899999999,920267.5899999999
+structurel_complet,Moyenne_historique_entreprise,brute,test,Unimer,2023,2024,2685482.0,9295771.0,6610289.0,6610289.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Zellidja,2023,2024,5410000.0,606798.6666666666,-4803201.333333333,4803201.333333333
+structurel_complet,Moyenne_historique_entreprise,brute,test,AFMA,2024,2025,18592000.0,22022000.0,3430000.0,3430000.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,AKDITAL,2024,2025,5677576.0,3517549.0,-2160027.0,2160027.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,ARADEI Capital,2024,2025,13486621.63,5772362.0,-7714259.630000001,7714259.630000001
+structurel_complet,Moyenne_historique_entreprise,brute,test,Atlanta,2024,2025,40561252.0,54913464.0,14352212.0,14352212.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,BCP,2024,2025,2167546000.0,1727506000.0,-440040000.0,440040000.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Brasseries du Maroc,2024,2025,187996812.0,137713239.68421054,-50283572.31578946,50283572.31578946
+structurel_complet,Moyenne_historique_entreprise,brute,test,CASH PLUS S.A,2024,2025,212103010.0,178171000.0,-33932010.0,33932010.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,CMGP GROUP,2024,2025,373469.0,314457.0,-59012.0,59012.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Cosumar,2024,2025,375170429.0,336577510.5555556,-38592918.44444442,38592918.44444442
+structurel_complet,Moyenne_historique_entreprise,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,8318911.428571428,-8285103.571428572,8285103.571428572
+structurel_complet,Moyenne_historique_entreprise,brute,test,DISTY RFA,2024,2025,3737785.0,3018426.0,-719359.0,719359.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,DISWAY,2024,2025,20159189.0,20159189.0,0.0,0.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,ENNAKL,2024,2025,77889700.83150001,54433844.05558334,-23455856.775916666,23455856.775916666
+structurel_complet,Moyenne_historique_entreprise,brute,test,Involys,2024,2025,157108.0,99982.89,-57125.11,57125.11
+structurel_complet,Moyenne_historique_entreprise,brute,test,Managem,2024,2025,4321925.0,35418275.0,31096350.0,31096350.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Microdata,2024,2025,21923922.0,15994280.0,-5929642.0,5929642.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,PROMOPHARM,2024,2025,38461011.0,30187925.468888894,-8273085.531111106,8273085.531111106
+structurel_complet,Moyenne_historique_entreprise,brute,test,SGTM S.A,2024,2025,655609313.03,374322000.0,-281287313.03,281287313.03
+structurel_complet,Moyenne_historique_entreprise,brute,test,STROC INDUSTRIE,2024,2025,893044.0,351615.0,-541429.0,541429.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Sonasid,2024,2025,156597905.35,73731175.0,-82866730.35,82866730.35
+structurel_complet,Moyenne_historique_entreprise,brute,test,TAQA MOROCCO,2024,2025,232518075.0,244285642.0,11767567.0,11767567.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,TGCC S.A,2024,2025,451699378.0,162568916.0,-289130462.0,289130462.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,TOTAL MAROC,2024,2025,444872652.0,466189051.0,21316399.0,21316399.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Unimer,2024,2025,1828143.0,7092341.333333333,5264198.333333333,5264198.333333333
+structurel_complet,Moyenne_historique_entreprise,brute,test,Vicenne,2024,2025,365832.0,168371.0,-197461.0,197461.0
+structurel_complet,Moyenne_historique_entreprise,brute,test,Zellidja,2024,2025,6170000.0,1807599.0,-4362401.0,4362401.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,124482208.5,-63165374.5,63165374.5
+structurel_complet,Mediane_historique_entreprise,brute,validation,PROMOPHARM,2021,2022,38972320.0,29470253.0,-9502067.0,9502067.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,226745249.0,-53243013.0,53243013.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Zellidja,2021,2022,10096.0,14698.0,4602.0,4602.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,125093914.0,-102007488.0,102007488.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Ciments du Maroc,2022,2023,391628469.0,363846700.0,-27781769.0,27781769.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Cosumar,2022,2023,508273674.0,325611059.0,-182662615.0,182662615.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,DISTY RFA,2022,2023,2928870.0,3197250.0,268380.0,268380.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Lydec,2022,2023,127308324.82,80334203.0,-46974121.81999999,46974121.81999999
+structurel_complet,Mediane_historique_entreprise,brute,validation,M2M,2022,2023,1832000.0,215923.0,-1616077.0,1616077.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Microdata,2022,2023,20098067.0,12549556.5,-7548510.5,7548510.5
+structurel_complet,Mediane_historique_entreprise,brute,validation,PROMOPHARM,2022,2023,30896094.0,29766304.0,-1129790.0,1129790.0
+structurel_complet,Mediane_historique_entreprise,brute,validation,Unimer,2022,2023,6190569.0,12400973.0,6210404.0,6210404.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Brasseries du Maroc,2023,2024,136784750.0,125341570.5,-11443179.5,11443179.5
+structurel_complet,Mediane_historique_entreprise,brute,test,Cosumar,2023,2024,487874939.0,335592639.5,-152282299.5,152282299.5
+structurel_complet,Mediane_historique_entreprise,brute,test,DISTY RFA,2023,2024,2929158.0,3063060.0,133902.0,133902.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Lydec,2023,2024,121000000.0,103821263.91,-17178736.090000004,17178736.090000004
+structurel_complet,Mediane_historique_entreprise,brute,test,M2M,2023,2024,1388172.0,1023961.5,-364210.5,364210.5
+structurel_complet,Mediane_historique_entreprise,brute,test,Microdata,2023,2024,24141088.0,12839006.0,-11302082.0,11302082.0
+structurel_complet,Mediane_historique_entreprise,brute,test,PROMOPHARM,2023,2024,33883641.0,30062355.0,-3821286.0,3821286.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Risma,2023,2024,2509443.0,1849000.0,-660443.0,660443.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Unimer,2023,2024,2685482.0,9295771.0,6610289.0,6610289.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Zellidja,2023,2024,5410000.0,19145.0,-5390855.0,5390855.0
+structurel_complet,Mediane_historique_entreprise,brute,test,AFMA,2024,2025,18592000.0,22022000.0,3430000.0,3430000.0
+structurel_complet,Mediane_historique_entreprise,brute,test,AKDITAL,2024,2025,5677576.0,3517549.0,-2160027.0,2160027.0
+structurel_complet,Mediane_historique_entreprise,brute,test,ARADEI Capital,2024,2025,13486621.63,5772362.0,-7714259.630000001,7714259.630000001
+structurel_complet,Mediane_historique_entreprise,brute,test,Atlanta,2024,2025,40561252.0,54913464.0,14352212.0,14352212.0
+structurel_complet,Mediane_historique_entreprise,brute,test,BCP,2024,2025,2167546000.0,1727506000.0,-440040000.0,440040000.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Brasseries du Maroc,2024,2025,187996812.0,125589227.0,-62407585.0,62407585.0
+structurel_complet,Mediane_historique_entreprise,brute,test,CASH PLUS S.A,2024,2025,212103010.0,178171000.0,-33932010.0,33932010.0
+structurel_complet,Mediane_historique_entreprise,brute,test,CMGP GROUP,2024,2025,373469.0,314457.0,-59012.0,59012.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Cosumar,2024,2025,375170429.0,345574220.0,-29596209.0,29596209.0
+structurel_complet,Mediane_historique_entreprise,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,7962033.0,-8641982.0,8641982.0
+structurel_complet,Mediane_historique_entreprise,brute,test,DISTY RFA,2024,2025,3737785.0,2929158.0,-808627.0,808627.0
+structurel_complet,Mediane_historique_entreprise,brute,test,DISWAY,2024,2025,20159189.0,20159189.0,0.0,0.0
+structurel_complet,Mediane_historique_entreprise,brute,test,ENNAKL,2024,2025,77889700.83150001,54433844.05558334,-23455856.775916666,23455856.775916666
+structurel_complet,Mediane_historique_entreprise,brute,test,Involys,2024,2025,157108.0,99982.89,-57125.11,57125.11
+structurel_complet,Mediane_historique_entreprise,brute,test,Managem,2024,2025,4321925.0,35418275.0,31096350.0,31096350.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Microdata,2024,2025,21923922.0,16454153.5,-5469768.5,5469768.5
+structurel_complet,Mediane_historique_entreprise,brute,test,PROMOPHARM,2024,2025,38461011.0,30126581.0,-8334430.0,8334430.0
+structurel_complet,Mediane_historique_entreprise,brute,test,SGTM S.A,2024,2025,655609313.03,374322000.0,-281287313.03,281287313.03
+structurel_complet,Mediane_historique_entreprise,brute,test,STROC INDUSTRIE,2024,2025,893044.0,351615.0,-541429.0,541429.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Sonasid,2024,2025,156597905.35,73731175.0,-82866730.35,82866730.35
+structurel_complet,Mediane_historique_entreprise,brute,test,TAQA MOROCCO,2024,2025,232518075.0,244285642.0,11767567.0,11767567.0
+structurel_complet,Mediane_historique_entreprise,brute,test,TGCC S.A,2024,2025,451699378.0,162568916.0,-289130462.0,289130462.0
+structurel_complet,Mediane_historique_entreprise,brute,test,TOTAL MAROC,2024,2025,444872652.0,466189051.0,21316399.0,21316399.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Unimer,2024,2025,1828143.0,6190569.0,4362426.0,4362426.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Vicenne,2024,2025,365832.0,168371.0,-197461.0,197461.0
+structurel_complet,Mediane_historique_entreprise,brute,test,Zellidja,2024,2025,6170000.0,905072.5,-5264927.5,5264927.5
+structurel_complet,Moyenne_globale_train,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,201946162.84506848,14298579.845068485,14298579.845068485
+structurel_complet,Moyenne_globale_train,brute,validation,PROMOPHARM,2021,2022,38972320.0,201946162.84506848,162973842.84506848,162973842.84506848
+structurel_complet,Moyenne_globale_train,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,201946162.84506848,-78042099.15493152,78042099.15493152
+structurel_complet,Moyenne_globale_train,brute,validation,Zellidja,2021,2022,10096.0,201946162.84506848,201936066.84506848,201936066.84506848
+structurel_complet,Moyenne_globale_train,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,201946162.84506848,-25155239.154931515,25155239.154931515
+structurel_complet,Moyenne_globale_train,brute,validation,Ciments du Maroc,2022,2023,391628469.0,201946162.84506848,-189682306.15493152,189682306.15493152
+structurel_complet,Moyenne_globale_train,brute,validation,Cosumar,2022,2023,508273674.0,201946162.84506848,-306327511.15493155,306327511.15493155
+structurel_complet,Moyenne_globale_train,brute,validation,DISTY RFA,2022,2023,2928870.0,201946162.84506848,199017292.84506848,199017292.84506848
+structurel_complet,Moyenne_globale_train,brute,validation,Lydec,2022,2023,127308324.82,201946162.84506848,74637838.02506849,74637838.02506849
+structurel_complet,Moyenne_globale_train,brute,validation,M2M,2022,2023,1832000.0,201946162.84506848,200114162.84506848,200114162.84506848
+structurel_complet,Moyenne_globale_train,brute,validation,Microdata,2022,2023,20098067.0,201946162.84506848,181848095.84506848,181848095.84506848
+structurel_complet,Moyenne_globale_train,brute,validation,PROMOPHARM,2022,2023,30896094.0,201946162.84506848,171050068.84506848,171050068.84506848
+structurel_complet,Moyenne_globale_train,brute,validation,Unimer,2022,2023,6190569.0,201946162.84506848,195755593.84506848,195755593.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Brasseries du Maroc,2023,2024,136784750.0,201946162.84506848,65161412.845068485,65161412.845068485
+structurel_complet,Moyenne_globale_train,brute,test,Cosumar,2023,2024,487874939.0,201946162.84506848,-285928776.15493155,285928776.15493155
+structurel_complet,Moyenne_globale_train,brute,test,DISTY RFA,2023,2024,2929158.0,201946162.84506848,199017004.84506848,199017004.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Lydec,2023,2024,121000000.0,201946162.84506848,80946162.84506848,80946162.84506848
+structurel_complet,Moyenne_globale_train,brute,test,M2M,2023,2024,1388172.0,201946162.84506848,200557990.84506848,200557990.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Microdata,2023,2024,24141088.0,201946162.84506848,177805074.84506848,177805074.84506848
+structurel_complet,Moyenne_globale_train,brute,test,PROMOPHARM,2023,2024,33883641.0,201946162.84506848,168062521.84506848,168062521.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Risma,2023,2024,2509443.0,201946162.84506848,199436719.84506848,199436719.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Unimer,2023,2024,2685482.0,201946162.84506848,199260680.84506848,199260680.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Zellidja,2023,2024,5410000.0,201946162.84506848,196536162.84506848,196536162.84506848
+structurel_complet,Moyenne_globale_train,brute,test,AFMA,2024,2025,18592000.0,201946162.84506848,183354162.84506848,183354162.84506848
+structurel_complet,Moyenne_globale_train,brute,test,AKDITAL,2024,2025,5677576.0,201946162.84506848,196268586.84506848,196268586.84506848
+structurel_complet,Moyenne_globale_train,brute,test,ARADEI Capital,2024,2025,13486621.63,201946162.84506848,188459541.2150685,188459541.2150685
+structurel_complet,Moyenne_globale_train,brute,test,Atlanta,2024,2025,40561252.0,201946162.84506848,161384910.84506848,161384910.84506848
+structurel_complet,Moyenne_globale_train,brute,test,BCP,2024,2025,2167546000.0,201946162.84506848,-1965599837.1549315,1965599837.1549315
+structurel_complet,Moyenne_globale_train,brute,test,Brasseries du Maroc,2024,2025,187996812.0,201946162.84506848,13949350.845068485,13949350.845068485
+structurel_complet,Moyenne_globale_train,brute,test,CASH PLUS S.A,2024,2025,212103010.0,201946162.84506848,-10156847.154931515,10156847.154931515
+structurel_complet,Moyenne_globale_train,brute,test,CMGP GROUP,2024,2025,373469.0,201946162.84506848,201572693.84506848,201572693.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Cosumar,2024,2025,375170429.0,201946162.84506848,-173224266.15493152,173224266.15493152
+structurel_complet,Moyenne_globale_train,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,201946162.84506848,185342147.84506848,185342147.84506848
+structurel_complet,Moyenne_globale_train,brute,test,DISTY RFA,2024,2025,3737785.0,201946162.84506848,198208377.84506848,198208377.84506848
+structurel_complet,Moyenne_globale_train,brute,test,DISWAY,2024,2025,20159189.0,201946162.84506848,181786973.84506848,181786973.84506848
+structurel_complet,Moyenne_globale_train,brute,test,ENNAKL,2024,2025,77889700.83150001,201946162.84506848,124056462.01356848,124056462.01356848
+structurel_complet,Moyenne_globale_train,brute,test,Involys,2024,2025,157108.0,201946162.84506848,201789054.84506848,201789054.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Managem,2024,2025,4321925.0,201946162.84506848,197624237.84506848,197624237.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Microdata,2024,2025,21923922.0,201946162.84506848,180022240.84506848,180022240.84506848
+structurel_complet,Moyenne_globale_train,brute,test,PROMOPHARM,2024,2025,38461011.0,201946162.84506848,163485151.84506848,163485151.84506848
+structurel_complet,Moyenne_globale_train,brute,test,SGTM S.A,2024,2025,655609313.03,201946162.84506848,-453663150.1849315,453663150.1849315
+structurel_complet,Moyenne_globale_train,brute,test,STROC INDUSTRIE,2024,2025,893044.0,201946162.84506848,201053118.84506848,201053118.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Sonasid,2024,2025,156597905.35,201946162.84506848,45348257.49506849,45348257.49506849
+structurel_complet,Moyenne_globale_train,brute,test,TAQA MOROCCO,2024,2025,232518075.0,201946162.84506848,-30571912.154931515,30571912.154931515
+structurel_complet,Moyenne_globale_train,brute,test,TGCC S.A,2024,2025,451699378.0,201946162.84506848,-249753215.15493152,249753215.15493152
+structurel_complet,Moyenne_globale_train,brute,test,TOTAL MAROC,2024,2025,444872652.0,201946162.84506848,-242926489.15493152,242926489.15493152
+structurel_complet,Moyenne_globale_train,brute,test,Unimer,2024,2025,1828143.0,201946162.84506848,200118019.84506848,200118019.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Vicenne,2024,2025,365832.0,201946162.84506848,201580330.84506848,201580330.84506848
+structurel_complet,Moyenne_globale_train,brute,test,Zellidja,2024,2025,6170000.0,201946162.84506848,195776162.84506848,195776162.84506848
+structurel_complet,Mediane_globale_train,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,61416511.0,-126231072.0,126231072.0
+structurel_complet,Mediane_globale_train,brute,validation,PROMOPHARM,2021,2022,38972320.0,61416511.0,22444191.0,22444191.0
+structurel_complet,Mediane_globale_train,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,61416511.0,-218571751.0,218571751.0
+structurel_complet,Mediane_globale_train,brute,validation,Zellidja,2021,2022,10096.0,61416511.0,61406415.0,61406415.0
+structurel_complet,Mediane_globale_train,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,61416511.0,-165684891.0,165684891.0
+structurel_complet,Mediane_globale_train,brute,validation,Ciments du Maroc,2022,2023,391628469.0,61416511.0,-330211958.0,330211958.0
+structurel_complet,Mediane_globale_train,brute,validation,Cosumar,2022,2023,508273674.0,61416511.0,-446857163.0,446857163.0
+structurel_complet,Mediane_globale_train,brute,validation,DISTY RFA,2022,2023,2928870.0,61416511.0,58487641.0,58487641.0
+structurel_complet,Mediane_globale_train,brute,validation,Lydec,2022,2023,127308324.82,61416511.0,-65891813.81999999,65891813.81999999
+structurel_complet,Mediane_globale_train,brute,validation,M2M,2022,2023,1832000.0,61416511.0,59584511.0,59584511.0
+structurel_complet,Mediane_globale_train,brute,validation,Microdata,2022,2023,20098067.0,61416511.0,41318444.0,41318444.0
+structurel_complet,Mediane_globale_train,brute,validation,PROMOPHARM,2022,2023,30896094.0,61416511.0,30520417.0,30520417.0
+structurel_complet,Mediane_globale_train,brute,validation,Unimer,2022,2023,6190569.0,61416511.0,55225942.0,55225942.0
+structurel_complet,Mediane_globale_train,brute,test,Brasseries du Maroc,2023,2024,136784750.0,61416511.0,-75368239.0,75368239.0
+structurel_complet,Mediane_globale_train,brute,test,Cosumar,2023,2024,487874939.0,61416511.0,-426458428.0,426458428.0
+structurel_complet,Mediane_globale_train,brute,test,DISTY RFA,2023,2024,2929158.0,61416511.0,58487353.0,58487353.0
+structurel_complet,Mediane_globale_train,brute,test,Lydec,2023,2024,121000000.0,61416511.0,-59583489.0,59583489.0
+structurel_complet,Mediane_globale_train,brute,test,M2M,2023,2024,1388172.0,61416511.0,60028339.0,60028339.0
+structurel_complet,Mediane_globale_train,brute,test,Microdata,2023,2024,24141088.0,61416511.0,37275423.0,37275423.0
+structurel_complet,Mediane_globale_train,brute,test,PROMOPHARM,2023,2024,33883641.0,61416511.0,27532870.0,27532870.0
+structurel_complet,Mediane_globale_train,brute,test,Risma,2023,2024,2509443.0,61416511.0,58907068.0,58907068.0
+structurel_complet,Mediane_globale_train,brute,test,Unimer,2023,2024,2685482.0,61416511.0,58731029.0,58731029.0
+structurel_complet,Mediane_globale_train,brute,test,Zellidja,2023,2024,5410000.0,61416511.0,56006511.0,56006511.0
+structurel_complet,Mediane_globale_train,brute,test,AFMA,2024,2025,18592000.0,61416511.0,42824511.0,42824511.0
+structurel_complet,Mediane_globale_train,brute,test,AKDITAL,2024,2025,5677576.0,61416511.0,55738935.0,55738935.0
+structurel_complet,Mediane_globale_train,brute,test,ARADEI Capital,2024,2025,13486621.63,61416511.0,47929889.37,47929889.37
+structurel_complet,Mediane_globale_train,brute,test,Atlanta,2024,2025,40561252.0,61416511.0,20855259.0,20855259.0
+structurel_complet,Mediane_globale_train,brute,test,BCP,2024,2025,2167546000.0,61416511.0,-2106129489.0,2106129489.0
+structurel_complet,Mediane_globale_train,brute,test,Brasseries du Maroc,2024,2025,187996812.0,61416511.0,-126580301.0,126580301.0
+structurel_complet,Mediane_globale_train,brute,test,CASH PLUS S.A,2024,2025,212103010.0,61416511.0,-150686499.0,150686499.0
+structurel_complet,Mediane_globale_train,brute,test,CMGP GROUP,2024,2025,373469.0,61416511.0,61043042.0,61043042.0
+structurel_complet,Mediane_globale_train,brute,test,Cosumar,2024,2025,375170429.0,61416511.0,-313753918.0,313753918.0
+structurel_complet,Mediane_globale_train,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,61416511.0,44812496.0,44812496.0
+structurel_complet,Mediane_globale_train,brute,test,DISTY RFA,2024,2025,3737785.0,61416511.0,57678726.0,57678726.0
+structurel_complet,Mediane_globale_train,brute,test,DISWAY,2024,2025,20159189.0,61416511.0,41257322.0,41257322.0
+structurel_complet,Mediane_globale_train,brute,test,ENNAKL,2024,2025,77889700.83150001,61416511.0,-16473189.831500009,16473189.831500009
+structurel_complet,Mediane_globale_train,brute,test,Involys,2024,2025,157108.0,61416511.0,61259403.0,61259403.0
+structurel_complet,Mediane_globale_train,brute,test,Managem,2024,2025,4321925.0,61416511.0,57094586.0,57094586.0
+structurel_complet,Mediane_globale_train,brute,test,Microdata,2024,2025,21923922.0,61416511.0,39492589.0,39492589.0
+structurel_complet,Mediane_globale_train,brute,test,PROMOPHARM,2024,2025,38461011.0,61416511.0,22955500.0,22955500.0
+structurel_complet,Mediane_globale_train,brute,test,SGTM S.A,2024,2025,655609313.03,61416511.0,-594192802.03,594192802.03
+structurel_complet,Mediane_globale_train,brute,test,STROC INDUSTRIE,2024,2025,893044.0,61416511.0,60523467.0,60523467.0
+structurel_complet,Mediane_globale_train,brute,test,Sonasid,2024,2025,156597905.35,61416511.0,-95181394.35,95181394.35
+structurel_complet,Mediane_globale_train,brute,test,TAQA MOROCCO,2024,2025,232518075.0,61416511.0,-171101564.0,171101564.0
+structurel_complet,Mediane_globale_train,brute,test,TGCC S.A,2024,2025,451699378.0,61416511.0,-390282867.0,390282867.0
+structurel_complet,Mediane_globale_train,brute,test,TOTAL MAROC,2024,2025,444872652.0,61416511.0,-383456141.0,383456141.0
+structurel_complet,Mediane_globale_train,brute,test,Unimer,2024,2025,1828143.0,61416511.0,59588368.0,59588368.0
+structurel_complet,Mediane_globale_train,brute,test,Vicenne,2024,2025,365832.0,61416511.0,61050679.0,61050679.0
+structurel_complet,Mediane_globale_train,brute,test,Zellidja,2024,2025,6170000.0,61416511.0,55246511.0,55246511.0
+structurel_complet,Regression_lineaire,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,84831942.43916701,-102815640.56083299,102815640.56083299
+structurel_complet,Regression_lineaire,brute,validation,PROMOPHARM,2021,2022,38972320.0,60815326.50639486,21843006.506394863,21843006.506394863
+structurel_complet,Regression_lineaire,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,174845876.1403246,-105142385.8596754,105142385.8596754
+structurel_complet,Regression_lineaire,brute,validation,Zellidja,2021,2022,10096.0,52785945.59996468,52775849.59996468,52775849.59996468
+structurel_complet,Regression_lineaire,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,99209056.28927144,-127892345.71072856,127892345.71072856
+structurel_complet,Regression_lineaire,brute,validation,Ciments du Maroc,2022,2023,391628469.0,187927414.63685024,-203701054.36314976,203701054.36314976
+structurel_complet,Regression_lineaire,brute,validation,Cosumar,2022,2023,508273674.0,138582500.00087184,-369691173.99912816,369691173.99912816
+structurel_complet,Regression_lineaire,brute,validation,DISTY RFA,2022,2023,2928870.0,51865135.355445,48936265.355445,48936265.355445
+structurel_complet,Regression_lineaire,brute,validation,Lydec,2022,2023,127308324.82,31137992.314018518,-96170332.50598148,96170332.50598148
+structurel_complet,Regression_lineaire,brute,validation,M2M,2022,2023,1832000.0,51417965.8543925,49585965.8543925,49585965.8543925
+structurel_complet,Regression_lineaire,brute,validation,Microdata,2022,2023,20098067.0,56193760.48932147,36095693.48932147,36095693.48932147
+structurel_complet,Regression_lineaire,brute,validation,PROMOPHARM,2022,2023,30896094.0,64440987.944028676,33544893.944028676,33544893.944028676
+structurel_complet,Regression_lineaire,brute,validation,Unimer,2022,2023,6190569.0,40586498.56060976,34395929.56060976,34395929.56060976
+structurel_complet,Regression_lineaire,brute,test,Brasseries du Maroc,2023,2024,136784750.0,137418786.7013763,634036.7013762891,634036.7013762891
+structurel_complet,Regression_lineaire,brute,test,Cosumar,2023,2024,487874939.0,249653636.54597557,-238221302.45402443,238221302.45402443
+structurel_complet,Regression_lineaire,brute,test,DISTY RFA,2023,2024,2929158.0,51068594.958031446,48139436.958031446,48139436.958031446
+structurel_complet,Regression_lineaire,brute,test,Lydec,2023,2024,121000000.0,74395721.01646101,-46604278.983538985,46604278.983538985
+structurel_complet,Regression_lineaire,brute,test,M2M,2023,2024,1388172.0,51614595.18577644,50226423.18577644,50226423.18577644
+structurel_complet,Regression_lineaire,brute,test,Microdata,2023,2024,24141088.0,57169596.268396616,33028508.268396616,33028508.268396616
+structurel_complet,Regression_lineaire,brute,test,PROMOPHARM,2023,2024,33883641.0,64890113.58028178,31006472.58028178,31006472.58028178
+structurel_complet,Regression_lineaire,brute,test,Risma,2023,2024,2509443.0,64931987.236825466,62422544.236825466,62422544.236825466
+structurel_complet,Regression_lineaire,brute,test,Unimer,2023,2024,2685482.0,40948023.05271822,38262541.05271822,38262541.05271822
+structurel_complet,Regression_lineaire,brute,test,Zellidja,2023,2024,5410000.0,50744328.83661285,45334328.83661285,45334328.83661285
+structurel_complet,Regression_lineaire,brute,test,AFMA,2024,2025,18592000.0,60443025.15746483,41851025.15746483,41851025.15746483
+structurel_complet,Regression_lineaire,brute,test,AKDITAL,2024,2025,5677576.0,32884334.480170637,27206758.480170637,27206758.480170637
+structurel_complet,Regression_lineaire,brute,test,ARADEI Capital,2024,2025,13486621.63,42632270.59157947,29145648.961579464,29145648.961579464
+structurel_complet,Regression_lineaire,brute,test,Atlanta,2024,2025,40561252.0,43497151.547955364,2935899.547955364,2935899.547955364
+structurel_complet,Regression_lineaire,brute,test,BCP,2024,2025,2167546000.0,576222025.392668,-1591323974.607332,1591323974.607332
+structurel_complet,Regression_lineaire,brute,test,Brasseries du Maroc,2024,2025,187996812.0,98362311.53010261,-89634500.46989739,89634500.46989739
+structurel_complet,Regression_lineaire,brute,test,CASH PLUS S.A,2024,2025,212103010.0,128582738.8787128,-83520271.1212872,83520271.1212872
+structurel_complet,Regression_lineaire,brute,test,CMGP GROUP,2024,2025,373469.0,31986233.589262307,31612764.589262307,31612764.589262307
+structurel_complet,Regression_lineaire,brute,test,Cosumar,2024,2025,375170429.0,239091100.33657074,-136079328.66342926,136079328.66342926
+structurel_complet,Regression_lineaire,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,40285803.02617973,23681788.02617973,23681788.02617973
+structurel_complet,Regression_lineaire,brute,test,DISTY RFA,2024,2025,3737785.0,49670372.28500748,45932587.28500748,45932587.28500748
+structurel_complet,Regression_lineaire,brute,test,DISWAY,2024,2025,20159189.0,54193450.82076496,34034261.82076496,34034261.82076496
+structurel_complet,Regression_lineaire,brute,test,ENNAKL,2024,2025,77889700.83150001,69392234.85464412,-8497465.976855889,8497465.976855889
+structurel_complet,Regression_lineaire,brute,test,Involys,2024,2025,157108.0,50469444.10407731,50312336.10407731,50312336.10407731
+structurel_complet,Regression_lineaire,brute,test,Managem,2024,2025,4321925.0,12116615.454091728,7794690.454091728,7794690.454091728
+structurel_complet,Regression_lineaire,brute,test,Microdata,2024,2025,21923922.0,58520080.13128093,36596158.13128093,36596158.13128093
+structurel_complet,Regression_lineaire,brute,test,PROMOPHARM,2024,2025,38461011.0,66769969.66204885,28308958.662048846,28308958.662048846
+structurel_complet,Regression_lineaire,brute,test,SGTM S.A,2024,2025,655609313.03,175535997.14079338,-480073315.8892066,480073315.8892066
+structurel_complet,Regression_lineaire,brute,test,STROC INDUSTRIE,2024,2025,893044.0,58725090.497523695,57832046.497523695,57832046.497523695
+structurel_complet,Regression_lineaire,brute,test,Sonasid,2024,2025,156597905.35,71055483.5647139,-85542421.7852861,85542421.7852861
+structurel_complet,Regression_lineaire,brute,test,TAQA MOROCCO,2024,2025,232518075.0,96399130.74642892,-136118944.2535711,136118944.2535711
+structurel_complet,Regression_lineaire,brute,test,TGCC S.A,2024,2025,451699378.0,98548099.0481529,-353151278.9518471,353151278.9518471
+structurel_complet,Regression_lineaire,brute,test,TOTAL MAROC,2024,2025,444872652.0,233855966.62279618,-211016685.37720382,211016685.37720382
+structurel_complet,Regression_lineaire,brute,test,Unimer,2024,2025,1828143.0,39740728.59498805,37912585.59498805,37912585.59498805
+structurel_complet,Regression_lineaire,brute,test,Vicenne,2024,2025,365832.0,49261990.09340507,48896158.09340507,48896158.09340507
+structurel_complet,Regression_lineaire,brute,test,Zellidja,2024,2025,6170000.0,53879697.991440564,47709697.991440564,47709697.991440564
+structurel_complet,Ridge,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,100512252.83825737,-87135330.16174263,87135330.16174263
+structurel_complet,Ridge,brute,validation,PROMOPHARM,2021,2022,38972320.0,54771820.58887115,15799500.588871151,15799500.588871151
+structurel_complet,Ridge,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,180058457.78028798,-99929804.21971202,99929804.21971202
+structurel_complet,Ridge,brute,validation,Zellidja,2021,2022,10096.0,40318320.50915781,40308224.50915781,40308224.50915781
+structurel_complet,Ridge,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,118645832.98526902,-108455569.01473098,108455569.01473098
+structurel_complet,Ridge,brute,validation,Ciments du Maroc,2022,2023,391628469.0,204814151.98707047,-186814317.01292953,186814317.01292953
+structurel_complet,Ridge,brute,validation,Cosumar,2022,2023,508273674.0,203800885.804379,-304472788.195621,304472788.195621
+structurel_complet,Ridge,brute,validation,DISTY RFA,2022,2023,2928870.0,41310986.022733,38382116.022733,38382116.022733
+structurel_complet,Ridge,brute,validation,Lydec,2022,2023,127308324.82,73156034.88187593,-54152289.93812406,54152289.93812406
+structurel_complet,Ridge,brute,validation,M2M,2022,2023,1832000.0,39871557.09005308,38039557.09005308,38039557.09005308
+structurel_complet,Ridge,brute,validation,Microdata,2022,2023,20098067.0,49069109.87643084,28971042.87643084,28971042.87643084
+structurel_complet,Ridge,brute,validation,PROMOPHARM,2022,2023,30896094.0,58642363.02714506,27746269.027145058,27746269.027145058
+structurel_complet,Ridge,brute,validation,Unimer,2022,2023,6190569.0,41214994.518232584,35024425.518232584,35024425.518232584
+structurel_complet,Ridge,brute,test,Brasseries du Maroc,2023,2024,136784750.0,145285687.76070982,8500937.760709822,8500937.760709822
+structurel_complet,Ridge,brute,test,Cosumar,2023,2024,487874939.0,284567029.8780966,-203307909.12190342,203307909.12190342
+structurel_complet,Ridge,brute,test,DISTY RFA,2023,2024,2929158.0,45319891.25595552,42390733.25595552,42390733.25595552
+structurel_complet,Ridge,brute,test,Lydec,2023,2024,121000000.0,102620188.56772074,-18379811.43227926,18379811.43227926
+structurel_complet,Ridge,brute,test,M2M,2023,2024,1388172.0,45419853.2411156,44031681.2411156,44031681.2411156
+structurel_complet,Ridge,brute,test,Microdata,2023,2024,24141088.0,53938355.1873315,29797267.187331498,29797267.187331498
+structurel_complet,Ridge,brute,test,PROMOPHARM,2023,2024,33883641.0,61691026.46729696,27807385.467296958,27807385.467296958
+structurel_complet,Ridge,brute,test,Risma,2023,2024,2509443.0,62867167.62355021,60357724.62355021,60357724.62355021
+structurel_complet,Ridge,brute,test,Unimer,2023,2024,2685482.0,43055068.762919724,40369586.762919724,40369586.762919724
+structurel_complet,Ridge,brute,test,Zellidja,2023,2024,5410000.0,46690953.50582498,41280953.50582498,41280953.50582498
+structurel_complet,Ridge,brute,test,AFMA,2024,2025,18592000.0,54766658.436633885,36174658.436633885,36174658.436633885
+structurel_complet,Ridge,brute,test,AKDITAL,2024,2025,5677576.0,35150926.30678502,29473350.306785017,29473350.306785017
+structurel_complet,Ridge,brute,test,ARADEI Capital,2024,2025,13486621.63,44081624.665866435,30595003.035866432,30595003.035866432
+structurel_complet,Ridge,brute,test,Atlanta,2024,2025,40561252.0,50719349.61125758,10158097.611257583,10158097.611257583
+structurel_complet,Ridge,brute,test,BCP,2024,2025,2167546000.0,699085666.7602835,-1468460333.2397165,1468460333.2397165
+structurel_complet,Ridge,brute,test,Brasseries du Maroc,2024,2025,187996812.0,106157849.65599482,-81838962.34400518,81838962.34400518
+structurel_complet,Ridge,brute,test,CASH PLUS S.A,2024,2025,212103010.0,123424852.9172192,-88678157.0827808,88678157.0827808
+structurel_complet,Ridge,brute,test,CMGP GROUP,2024,2025,373469.0,33709138.16362387,33335669.16362387,33335669.16362387
+structurel_complet,Ridge,brute,test,Cosumar,2024,2025,375170429.0,275116738.0718235,-100053690.92817652,100053690.92817652
+structurel_complet,Ridge,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,40351594.818570614,23747579.818570614,23747579.818570614
+structurel_complet,Ridge,brute,test,DISTY RFA,2024,2025,3737785.0,45883759.34392846,42145974.34392846,42145974.34392846
+structurel_complet,Ridge,brute,test,DISWAY,2024,2025,20159189.0,55296534.77943671,35137345.77943671,35137345.77943671
+structurel_complet,Ridge,brute,test,ENNAKL,2024,2025,77889700.83150001,71178806.13796553,-6710894.693534479,6710894.693534479
+structurel_complet,Ridge,brute,test,Involys,2024,2025,157108.0,44398614.88283831,44241506.88283831,44241506.88283831
+structurel_complet,Ridge,brute,test,Managem,2024,2025,4321925.0,30084217.812443614,25762292.812443614,25762292.812443614
+structurel_complet,Ridge,brute,test,Microdata,2024,2025,21923922.0,55865674.39065853,33941752.39065853,33941752.39065853
+structurel_complet,Ridge,brute,test,PROMOPHARM,2024,2025,38461011.0,63847993.09165156,25386982.09165156,25386982.09165156
+structurel_complet,Ridge,brute,test,SGTM S.A,2024,2025,655609313.03,214279833.75747824,-441329479.27252173,441329479.27252173
+structurel_complet,Ridge,brute,test,STROC INDUSTRIE,2024,2025,893044.0,50438603.58470631,49545559.58470631,49545559.58470631
+structurel_complet,Ridge,brute,test,Sonasid,2024,2025,156597905.35,87357014.469105,-69240890.88089499,69240890.88089499
+structurel_complet,Ridge,brute,test,TAQA MOROCCO,2024,2025,232518075.0,133215034.33132179,-99303040.66867821,99303040.66867821
+structurel_complet,Ridge,brute,test,TGCC S.A,2024,2025,451699378.0,120625153.95858829,-331074224.0414117,331074224.0414117
+structurel_complet,Ridge,brute,test,TOTAL MAROC,2024,2025,444872652.0,294756155.32923657,-150116496.67076343,150116496.67076343
+structurel_complet,Ridge,brute,test,Unimer,2024,2025,1828143.0,41412540.58067754,39584397.58067754,39584397.58067754
+structurel_complet,Ridge,brute,test,Vicenne,2024,2025,365832.0,43682697.02854049,43316865.02854049,43316865.02854049
+structurel_complet,Ridge,brute,test,Zellidja,2024,2025,6170000.0,47372149.37309116,41202149.37309116,41202149.37309116
+structurel_complet,ElasticNet,brute,validation,Brasseries du Maroc,2021,2022,187647583.0,111681637.80313736,-75965945.19686264,75965945.19686264
+structurel_complet,ElasticNet,brute,validation,PROMOPHARM,2021,2022,38972320.0,61597138.0069699,22624818.0069699,22624818.0069699
+structurel_complet,ElasticNet,brute,validation,SODEP-Marsa Maroc,2021,2022,279988262.0,179705935.92314658,-100282326.07685342,100282326.07685342
+structurel_complet,ElasticNet,brute,validation,Zellidja,2021,2022,10096.0,46012186.2202346,46002090.2202346,46002090.2202346
+structurel_complet,ElasticNet,brute,validation,Brasseries du Maroc,2022,2023,227101402.0,127514695.56507908,-99586706.43492092,99586706.43492092
+structurel_complet,ElasticNet,brute,validation,Ciments du Maroc,2022,2023,391628469.0,193873017.124974,-197755451.875026,197755451.875026
+structurel_complet,ElasticNet,brute,validation,Cosumar,2022,2023,508273674.0,231190278.99736646,-277083395.0026336,277083395.0026336
+structurel_complet,ElasticNet,brute,validation,DISTY RFA,2022,2023,2928870.0,48067695.14248291,45138825.14248291,45138825.14248291
+structurel_complet,ElasticNet,brute,validation,Lydec,2022,2023,127308324.82,110699464.49194334,-16608860.328056648,16608860.328056648
+structurel_complet,ElasticNet,brute,validation,M2M,2022,2023,1832000.0,46214585.75668189,44382585.75668189,44382585.75668189
+structurel_complet,ElasticNet,brute,validation,Microdata,2022,2023,20098067.0,56530216.319634944,36432149.319634944,36432149.319634944
+structurel_complet,ElasticNet,brute,validation,PROMOPHARM,2022,2023,30896094.0,65278219.00810921,34382125.00810921,34382125.00810921
+structurel_complet,ElasticNet,brute,validation,Unimer,2022,2023,6190569.0,55354819.803632975,49164250.803632975,49164250.803632975
+structurel_complet,ElasticNet,brute,test,Brasseries du Maroc,2023,2024,136784750.0,148174773.8346253,11390023.834625304,11390023.834625304
+structurel_complet,ElasticNet,brute,test,Cosumar,2023,2024,487874939.0,294444403.9466808,-193430535.05331922,193430535.05331922
+structurel_complet,ElasticNet,brute,test,DISTY RFA,2023,2024,2929158.0,51639793.80657676,48710635.80657676,48710635.80657676
+structurel_complet,ElasticNet,brute,test,Lydec,2023,2024,121000000.0,135750071.55003867,14750071.550038666,14750071.550038666
+structurel_complet,ElasticNet,brute,test,M2M,2023,2024,1388172.0,51325532.14260921,49937360.14260921,49937360.14260921
+structurel_complet,ElasticNet,brute,test,Microdata,2023,2024,24141088.0,61550891.8129593,37409803.8129593,37409803.8129593
+structurel_complet,ElasticNet,brute,test,PROMOPHARM,2023,2024,33883641.0,68735277.8683744,34851636.86837441,34851636.86837441
+structurel_complet,ElasticNet,brute,test,Risma,2023,2024,2509443.0,75261202.90755293,72751759.90755293,72751759.90755293
+structurel_complet,ElasticNet,brute,test,Unimer,2023,2024,2685482.0,58066987.14371374,55381505.14371374,55381505.14371374
+structurel_complet,ElasticNet,brute,test,Zellidja,2023,2024,5410000.0,54997812.677958935,49587812.677958935,49587812.677958935
+structurel_complet,ElasticNet,brute,test,AFMA,2024,2025,18592000.0,59531323.43536496,40939323.43536496,40939323.43536496
+structurel_complet,ElasticNet,brute,test,AKDITAL,2024,2025,5677576.0,50574064.78512773,44896488.78512773,44896488.78512773
+structurel_complet,ElasticNet,brute,test,ARADEI Capital,2024,2025,13486621.63,59086234.26311609,45599612.63311609,45599612.63311609
+structurel_complet,ElasticNet,brute,test,Atlanta,2024,2025,40561252.0,67567521.31898138,27006269.31898138,27006269.31898138
+structurel_complet,ElasticNet,brute,test,BCP,2024,2025,2167546000.0,706922882.5469619,-1460623117.4530382,1460623117.4530382
+structurel_complet,ElasticNet,brute,test,Brasseries du Maroc,2024,2025,187996812.0,116658983.75818172,-71337828.24181828,71337828.24181828
+structurel_complet,ElasticNet,brute,test,CASH PLUS S.A,2024,2025,212103010.0,115518320.70320722,-96584689.29679278,96584689.29679278
+structurel_complet,ElasticNet,brute,test,CMGP GROUP,2024,2025,373469.0,48785068.368717164,48411599.368717164,48411599.368717164
+structurel_complet,ElasticNet,brute,test,Cosumar,2024,2025,375170429.0,287913133.30529433,-87257295.69470567,87257295.69470567
+structurel_complet,ElasticNet,brute,test,DELTA HOLDING S.A,2024,2025,16604015.0,52766259.65061137,36162244.65061137,36162244.65061137
+structurel_complet,ElasticNet,brute,test,DISTY RFA,2024,2025,3737785.0,54345199.957903534,50607414.957903534,50607414.957903534
+structurel_complet,ElasticNet,brute,test,DISWAY,2024,2025,20159189.0,67870664.82568944,47711475.825689435,47711475.825689435
+structurel_complet,ElasticNet,brute,test,ENNAKL,2024,2025,77889700.83150001,81583193.60182035,3693492.770320341,3693492.770320341
+structurel_complet,ElasticNet,brute,test,Involys,2024,2025,157108.0,50591045.83207491,50433937.83207491,50433937.83207491
+structurel_complet,ElasticNet,brute,test,Managem,2024,2025,4321925.0,60712345.78619206,56390420.78619206,56390420.78619206
+structurel_complet,ElasticNet,brute,test,Microdata,2024,2025,21923922.0,63763964.111555845,41840042.111555845,41840042.111555845
+structurel_complet,ElasticNet,brute,test,PROMOPHARM,2024,2025,38461011.0,71009884.90431944,32548873.904319435,32548873.904319435
+structurel_complet,ElasticNet,brute,test,SGTM S.A,2024,2025,655609313.03,238064956.55531323,-417544356.47468674,417544356.47468674
+structurel_complet,ElasticNet,brute,test,STROC INDUSTRIE,2024,2025,893044.0,54334795.06565136,53441751.06565136,53441751.06565136
+structurel_complet,ElasticNet,brute,test,Sonasid,2024,2025,156597905.35,112554542.90928787,-44043362.440712124,44043362.440712124
+structurel_complet,ElasticNet,brute,test,TAQA MOROCCO,2024,2025,232518075.0,166812661.66724735,-65705413.332752645,65705413.332752645
+structurel_complet,ElasticNet,brute,test,TGCC S.A,2024,2025,451699378.0,144063016.7214573,-307636361.2785427,307636361.2785427
+structurel_complet,ElasticNet,brute,test,TOTAL MAROC,2024,2025,444872652.0,336670419.1445619,-108202232.85543811,108202232.85543811
+structurel_complet,ElasticNet,brute,test,Unimer,2024,2025,1828143.0,56234297.187457055,54406154.187457055,54406154.187457055
+structurel_complet,ElasticNet,brute,test,Vicenne,2024,2025,365832.0,50434250.94821486,50068418.94821486,50068418.94821486
+structurel_complet,ElasticNet,brute,test,Zellidja,2024,2025,6170000.0,52656700.37873009,46486700.37873009,46486700.37873009

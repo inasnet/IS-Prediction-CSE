@@ -1,0 +1,24 @@
+{
+  "experience": "etendu",
+  "fichier_source": "C:\\Users\\HP\\Desktop\\var fin eco\\data\\output\\echantillon_t_plus_1_etendu_v27.csv",
+  "observations": 99,
+  "entreprises": 35,
+  "variables": [
+    "is_mad",
+    "chiffre_affaires",
+    "capitaux_propres",
+    "immobilisations_corporelles",
+    "resultat_avant_impot",
+    "resultat_net"
+  ],
+  "cible": "is_cible_t_plus_1",
+  "decoupage": {
+    "train": 56,
+    "validation": 10,
+    "test": 33
+  },
+  "echelle_cible": "brute_MAD",
+  "log1p_utilise": false,
+  "regle_selection": "Hyperparamètres sélectionnés sur la validation uniquement. Réentraînement sur train + validation avant le test.",
+  "predictions_negatives": "Les prédictions négatives sont ramenées à zéro."
+}

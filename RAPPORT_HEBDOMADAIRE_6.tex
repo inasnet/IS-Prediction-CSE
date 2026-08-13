@@ -1,0 +1,592 @@
+\documentclass[11pt,a4paper]{article}
+
+% =========================================================
+% PACKAGES
+% =========================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{amsmath}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable}
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% =========================================================
+% COULEURS (identiques aux rapports precedents)
+% Doivent etre definies AVANT hyperref, qui les reference.
+% =========================================================
+\definecolor{depfteal}{RGB}{21,94,84}
+\definecolor{depfblue}{RGB}{31,73,97}
+\definecolor{depfgrey}{RGB}{90,90,90}
+\definecolor{depfred}{RGB}{140,40,40}
+
+\usepackage[colorlinks=true,linkcolor=depfteal,citecolor=depfteal,urlcolor=depfteal]{hyperref}
+\usepackage{lastpage}
+
+% =========================================================
+% MISE EN FORME DES TITRES DE SECTION
+% =========================================================
+\titleformat{\section}{\large\bfseries\color{depfteal}}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{depfteal}}{\thesubsection}{1em}{}
+
+% =========================================================
+% EN-TETE / PIED DE PAGE
+% =========================================================
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{Rapport hebdomadaire de stage}
+\fancyhead[R]{DEPF}
+\fancyfoot[C]{Page \thepage\ sur \pageref{LastPage}}
+
+% =========================================================
+% BOITES COLOREES
+% =========================================================
+\newtcolorbox{rappel}{
+  breakable, enhanced,
+  colback=depfblue!5, colframe=depfblue,
+  boxrule=0.8pt, arc=2pt,
+  title={Rappel : où s'était arrêtée la semaine 5},
+  fonttitle=\bfseries\color{white},
+  colbacktitle=depfblue
+}
+
+\newtcolorbox{alerte}{
+  breakable, enhanced,
+  colback=depfred!5, colframe=depfred,
+  boxrule=0.8pt, arc=2pt,
+  title={Résultat retiré après audit indépendant},
+  fonttitle=\bfseries\color{white},
+  colbacktitle=depfred
+}
+
+\newtcolorbox{resultat}{
+  breakable, enhanced,
+  colback=depfteal!5, colframe=depfteal,
+  boxrule=0.8pt, arc=2pt,
+  title={Résultat validé},
+  fonttitle=\bfseries\color{white},
+  colbacktitle=depfteal
+}
+
+\newtcolorbox{travaux}{
+  breakable, enhanced,
+  colback=depfteal!5, colframe=depfteal,
+  boxrule=0.8pt, arc=2pt,
+  title={Travaux réalisés au cours de la semaine},
+  fonttitle=\bfseries\color{white},
+  colbacktitle=depfteal
+}
+
+\begin{document}
+
+% =========================================================
+% PAGE DE TITRE
+% =========================================================
+\begin{titlepage}
+\centering
+
+\begin{minipage}{0.3\textwidth}
+\centering
+\includegraphics[width=0.8\textwidth]{emi_logo.png} % logo EMI (meme fichier que les semaines precedentes)
+\end{minipage}
+\begin{minipage}{0.4\textwidth}
+\centering
+\textbf{Direction des Études et\\des Prévisions\\Financières}\\[2pt]
+Ministère de l'Économie et des\\Finances
+\end{minipage}
+\begin{minipage}{0.25\textwidth}
+\centering
+\includegraphics[width=0.6\textwidth]{royaume_logo.png} % logo Royaume du Maroc
+\end{minipage}
+
+\vspace{1cm}
+\noindent\rule{\textwidth}{0.8pt}
+
+\vspace{0.5cm}
+{\Huge\bfseries\color{depfteal} Rapport d'activité hebdomadaire}\\[6pt]
+{\Large Semaine 6}
+
+\vspace{0.3cm}
+\noindent\rule{\textwidth}{0.8pt}
+
+\vspace{1.5cm}
+{\large\bfseries Sujet du stage}\\[6pt]
+{\Large\bfseries Prévision de l'Impôt sur les Sociétés des\\
+entreprises cotées à la Bourse de Casablanca à\\
+partir de leurs états financiers}\\[4pt]
+{\large par Machine Learning et Transfer Learning}
+
+\vspace{1.5cm}
+\begin{tabular}{ll}
+\textbf{Stagiaire :} & Inas Aït Benaddi \\[4pt]
+\textbf{Filière :} & Génie Modélisation et Informatique Scientifique \\[4pt]
+\textbf{Encadrants professionnels :} & BERBICH Zineb / KABBAJ Mohamed Mustapha \\[4pt]
+\textbf{Organisme d'accueil :} & DEPF — Ministère de l'Économie et des Finances \\[4pt]
+\textbf{Date de remise :} & Vendredi 14 août 2026 \\
+\end{tabular}
+
+\vfill
+{Août 2026}
+
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% =========================================================
+% RESUME
+% =========================================================
+\section*{Résumé}
+\addcontentsline{toc}{section}{Résumé}
+
+Cette semaine a permis de mettre en œuvre la méthode proposée dans la revue de
+littérature de la semaine 5 (comparaison des modèles historique, cotées et
+combiné), et d'étendre en parallèle la modélisation entreprise par secteur
+d'activité. Une première implémentation du modèle national a produit un
+résultat très favorable (gain de 43\,\% sur la persistance, jugé
+statistiquement significatif). Une vérification indépendante et systématique
+de cette implémentation a cependant révélé un biais de sélection de modèle :
+le résultat ne résistait pas à une méthodologie strictement contrôlée. Le
+modèle a été entièrement reconstruit avec une cible correctement sourcée, un
+périmètre d'entreprises cotées stable dans le temps et une seule spécification
+fixée avant tout résultat. Le résultat obtenu est plus modeste, mais
+cohérent avec l'ensemble des résultats déjà observés au niveau entreprise et
+sectoriel : \textbf{aucun modèle testé dans ce projet, à quelque niveau que ce
+soit, ne bat de façon stable la simple persistance}. Un second résultat,
+lui authentiquement validé, a également été produit : une actualisation de
+la prévision 2026 à partir de la valeur réelle de juin 2026, qui réduit
+l'erreur de 63,8\,\% par rapport à la persistance sur six années de test
+historiques.
+
+À la suite de ce constat, la série historique nationale d'IS a été vérifiée
+directement à partir de vingt bulletins primaires de la Trésorerie Générale
+du Royaume et étendue de neuf à vingt années (2006--2025) ; le nowcast a été
+revalidé sur cette base élargie et confirmé (51,4\,\% de réduction d'erreur
+sur dix-sept années, contre 63,8\,\% sur six années précédemment -- même
+conclusion, échantillon bien plus large). Le premier volet de Transfer
+Learning prévu au sujet du stage a également été implémenté~: un signal
+entraîné sur le panel entreprise, transféré à la prévision nationale,
+l'améliore de 17,6\,\%, sans que l'écart soit démontré statistiquement --
+c'est néanmoins le seul cas de tout le projet où un modèle bat la
+persistance en moyenne. Deux extensions de cette piste (transfert au niveau
+sectoriel, modèle national reconstruit sur la série historique élargie) ont
+été testées avec la même rigueur et n'ont pas amélioré la situation --
+résultats rapportés tels quels, conformément à la discipline de vérification
+déjà appliquée au reste du projet.
+
+% =========================================================
+\section{Où s'était arrêtée la semaine 5}
+
+\begin{rappel}
+Le rapport de la semaine 5 se terminait sur quatre points en attente :
+\begin{itemize}[leftmargin=1.2em]
+  \item réconciliation des écarts observés entre sources pour la série
+        macroéconomique 2019--2022 ;
+  \item complément de la série macroéconomique pour les années manquantes ;
+  \item vérification manuelle des 24 alertes de rupture d'échelle restantes ;
+  \item \textbf{arbitrage, avec les encadrants, de la méthode retenue}
+        pour relier le panel d'entreprises cotées à la cible macroéconomique
+        nationale -- trois approches avaient été identifiées dans la
+        littérature (microsimulation stratifiée, écart fiscal FMI,
+        repondération/vieillissement de panel), avec un avertissement
+        explicite sur le risque d'extrapolation biaisée d'un échantillon non
+        aléatoire.
+\end{itemize}
+Le travail de cette semaine part directement de ce dernier point : la
+méthode retenue -- utiliser les sociétés cotées comme indicateur avancé,
+sans extrapolation représentative -- a été mise en œuvre et testée.
+\end{rappel}
+
+% =========================================================
+\section{Extension du panel entreprise et des scénarios sectoriels}
+
+En parallèle du travail sur la cible nationale, la modélisation au niveau
+entreprise a été étendue et affinée :
+\begin{itemize}[leftmargin=1.2em]
+  \item priorisation et audit des paires d'observations encore incomplètes ;
+  \item validation temporelle glissante (fenêtre expansive) généralisée à
+        l'ensemble du panel ;
+  \item séparation stricte entre panel financier (banques, sociétés de
+        financement) et panel non financier, avec intégration de variables
+        bancaires spécifiques (crédits, dépôts, Produit Net Bancaire, coût
+        du risque) après double validation croisée sur les publications
+        successives ;
+  \item consolidation sectorielle finale et production des figures et
+        tableaux de synthèse.
+\end{itemize}
+
+Un résultat méthodologique notable a été obtenu à cette occasion : une
+première analyse de performance par secteur affichait des gains apparents de
+20 à 25\,\% pour plusieurs secteurs. Une seconde analyse, construite
+spécifiquement pour éliminer la fuite de sélection de la première (le modèle
+n'était plus choisi en fonction de sa performance sur les données mêmes qui
+servaient à l'évaluer), a montré que le gain réel n'était que de 0,81\,\%,
+porté presque entièrement par le secteur bancaire. C'est le même phénomène
+que celui détaillé en section~\ref{sec:audit} pour le modèle national, mais
+détecté et corrigé en interne avant tout résultat public.
+
+L'intégration des variables bancaires spécifiques, bien que rigoureuse sur le
+plan du contrôle de périmètre comptable, n'a pas atteint une couverture
+suffisante pour être exploitable en modélisation (moins de 20 observations
+selon les scénarios).
+
+% =========================================================
+\section{Première implémentation du modèle national}
+
+La méthode proposée en semaine 5 a été implémentée : trois modèles
+(historique seul, sociétés cotées seules, combiné) ont été comparés sur une
+série nationale d'IS reconstituée, avec indicateurs des sociétés cotées
+calculés à périmètre constant.
+
+Résultat initial obtenu :
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lrr}
+\toprule
+\textbf{Modèle} & \textbf{MAE (MMDH)} & \textbf{Gain vs naïf} \\
+\midrule
+Combiné -- Ridge & 3,73 & 43,17\,\% \\
+Combiné -- Huber & 3,95 & 39,75\,\% \\
+Sociétés cotées -- Ridge & 4,10 & 37,51\,\% \\
+Historique -- Ridge & 6,29 & 4,09\,\% \\
+Naïf & 6,56 & Référence \\
+\bottomrule
+\end{tabular}
+\caption{Résultat de la première implémentation (retiré depuis, voir section suivante)}
+\end{table}
+
+Un intervalle bootstrap sur la différence de MAE excluait zéro et un test de
+Wilcoxon donnait $p=0{,}0195$. Les tests d'ablation (retrait d'une variable à
+la fois) conservaient tous un gain positif, et une comparaison à des
+références plus exigeantes (ARX(1), dérive, tendance linéaire) confirmait le
+modèle combiné en tête. Sur cette seule base, la conclusion semblait solide.
+
+% =========================================================
+\section{Audit indépendant et correction méthodologique}
+\label{sec:audit}
+
+Avant de considérer ce résultat comme acquis, une vérification indépendante
+et systématique de son code a été menée -- dans le même esprit que la
+vérification de la chaîne de traitement entreprise réalisée en semaine 5.
+
+\begin{alerte}
+La vérification a identifié quatre problèmes cumulatifs :
+\begin{itemize}[leftmargin=1.2em]
+  \item le modèle « gagnant » avait été choisi en comparant environ dix-sept
+        spécifications (familles de variables, modèles, ablations)
+        \textbf{directement sur le même échantillon de dix années} qui
+        servait ensuite à démontrer sa supériorité -- un cas de
+        sur-ajustement de sélection ;
+  \item la significativité statistique s'effondrait ($p$ passant de $0{,}02$
+        à $0{,}08$) dès que les deux années les plus extrêmes du test
+        étaient retirées ;
+  \item le panel d'entreprises cotées utilisé pour construire les
+        indicateurs n'avait pas une composition stable : il comptait 27
+        entreprises en 2016 contre 77 en 2025, une croissance corrélée au
+        calendrier de collecte du stage plutôt qu'à une réalité économique,
+        ce qui rendait les indicateurs des années récentes mécaniquement
+        plus précis ;
+  \item la cible (IS national) provenait d'un fichier Excel personnel non
+        versionné et sans source citée, avec un écart non expliqué d'environ
+        0,5\,\% sur l'année 2023 par rapport aux bulletins officiels de la
+        Trésorerie Générale du Royaume.
+\end{itemize}
+\end{alerte}
+
+Le modèle a été entièrement reconstruit sur ces quatre points :
+\begin{enumerate}[leftmargin=1.4em]
+  \item la cible provient désormais uniquement des bulletins TGR
+        individuellement sourcés et archivés (URL et statut de validation
+        conservés pour chaque valeur) ;
+  \item le panel d'entreprises cotées est restreint aux sociétés
+        \textbf{non financières présentes sans interruption de 2016 à
+        2025} (sept entreprises), pour éliminer le biais de calendrier de
+        collecte -- cohérent avec la séparation financier/non financier déjà
+        appliquée au niveau entreprise (section précédente) ;
+  \item une seule spécification est testée, fixée avant tout résultat
+        (croissance de l'IS national, du résultat avant impôt et du chiffre
+        d'affaires des sociétés cotées du panel fixe) ;
+  \item la validation utilise une procédure leave-one-year-out, seule
+        méthode défendable avec aussi peu d'observations (sept années
+        évaluables, 2019--2025), sans aucune comparaison de modèles sur ces
+        prédictions.
+\end{enumerate}
+
+Résultat obtenu sur cette base corrigée : le modèle ne bat pas la
+persistance (MAE 12,07 MMDH contre 7,94 MMDH pour le naïf), et l'intervalle
+bootstrap sur la différence \textbf{inclut zéro} -- aucun avantage
+statistiquement stable n'est démontré.
+
+% =========================================================
+\section{Résultat consolidé à travers l'ensemble du projet}
+
+Le résultat corrigé n'est pas un accident isolé : il confirme, à l'échelle
+nationale, ce qui avait déjà été observé à tous les autres niveaux testés
+depuis le début du stage.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lrl}
+\toprule
+\textbf{Niveau} & \textbf{Résultat vs naïf} & \textbf{Conclusion} \\
+\midrule
+Entreprise, structurel/étendu & -- & Naïf gagne \\
+Entreprise, validation glissante & 0\,\% & Naïf gagne \\
+Sectoriel (sélection biaisée) & +20 à 25\,\% & Invalidé (voir ci-dessus) \\
+Sectoriel (validation stricte) & +0,81\,\% & Non concluant, non significatif \\
+Non financier & -- & Naïf gagne \\
+Bancaire & +1,6\,\% & Non significatif \\
+National (implémentation initiale) & +43,17\,\% & \textbf{Retiré après audit} \\
+National (version corrigée) & $-52\,\%$ & Naïf gagne \\
+\bottomrule
+\end{tabular}
+\caption{Synthèse de tous les scénarios testés depuis le début du stage}
+\end{table}
+
+Cette convergence, obtenue à des niveaux et par des méthodes indépendantes,
+constitue en elle-même le résultat scientifique le plus robuste du stage :
+l'IS présente une inertie d'une année sur l'autre suffisamment forte, et le
+volume de données actuellement disponible est suffisamment restreint, pour
+qu'aucun modèle testé ne batte de façon fiable une simple règle de
+persistance. Ce diagnostic motive directement le recours au Transfer
+Learning prévu dans le sujet du stage : la tâche cible (série nationale ou
+sectorielle) manque structurellement de données, mais une tâche source plus
+riche (le panel entreprise, 749 observations) est disponible pour être
+transférée.
+
+% =========================================================
+\section{Un résultat positif et validé : actualisation avec juin 2026 réel}
+
+Une donnée disponible n'avait pas encore été exploitée : la valeur réelle de
+l'IS national cumulé à fin juin 2026 (68,46 MMDH), déjà publiée par la TGR.
+Contrairement aux indicateurs des sociétés cotées, il ne s'agit pas d'une
+extrapolation mais d'une observation réelle de l'année à prévoir.
+
+\begin{resultat}
+En estimant le ratio historique juin/décembre (moyenne des trois années
+précédentes) et en l'appliquant à la valeur réelle de juin 2026, une
+prévision actualisée du cumul de décembre 2026 a été produite et validée en
+walk-forward sur six années historiques (2020--2025) :
+\begin{itemize}[leftmargin=1.2em]
+  \item MAE de cette méthode : 3,27 MMDH ;
+  \item MAE de la persistance sur les mêmes années : 9,03 MMDH ;
+  \item réduction d'erreur : 63,8\,\% ;
+  \item \textbf{prévision recommandée pour décembre 2026 : 118,87 MMDH}
+        (contre 94,79 MMDH pour la persistance annuelle pure, qui n'utilise
+        aucune information de 2026).
+\end{itemize}
+Une seule méthode a été testée, fixée avant la validation -- le même
+principe de rigueur que pour le modèle nationale ci-dessus, avec un résultat
+qui, cette fois, résiste à la vérification.
+\end{resultat}
+
+% =========================================================
+\section{Vérification et extension de la série historique (2006--2025)}
+
+Le résultat précédent reposait sur une série TGR archivée couvrant
+2017--2025 seulement. Vingt bulletins mensuels de statistiques des finances
+publiques (BSFP) de la TGR, couvrant juin et décembre pour la période
+2006--2016, ont été fournis et dépouillés directement (table \textit{Recettes
+Ordinaires}, ligne \textit{Impôt sur les Sociétés}). Les dix-huit valeurs
+extraites correspondent exactement (100\,\%) à une collecte manuelle
+effectuée en parallèle sur le site de la TGR, ce qui confirme la fiabilité de
+cette dernière et permet désormais de citer chaque valeur à son bulletin
+d'origine. Certains écarts observés ponctuellement entre bulletins successifs
+(ex. 2016, 2018) s'expliquent par un phénomène documenté dans les bulletins
+eux-mêmes : la valeur ``Statistiques'' publiée l'année même diffère parfois
+légèrement de la valeur ``Comptabilité'' révisée, reprise en comparatif dans
+un bulletin ultérieur -- ce n'est pas une erreur de collecte.
+
+La série annuelle (décembre) est désormais continue sur \textbf{vingt années}
+(2006--2025), contre neuf auparavant. Une seule année (2006) reste au niveau
+de confiance ``collecte manuelle'', toutes les autres sont sourcées à un
+bulletin précis.
+
+% =========================================================
+\section{Revalidation du nowcast sur la série longue}
+
+La méthode de nowcast validée ci-dessus a été revalidée en walk-forward sur
+la série étendue, au lieu des six années disponibles précédemment.
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Validation} & \textbf{Années évaluées} & \textbf{MAE nowcast} & \textbf{MAE persistance} \\
+\midrule
+Initiale (2020--2025) & 6 & 3,27 MMDH & 9,03 MMDH \\
+Étendue (2009--2025) & 17 & 2,44 MMDH & 5,01 MMDH \\
+\bottomrule
+\end{tabular}
+\caption{Nowcast juin$\to$décembre : réduction d'erreur de 63,8\,\% (initiale) contre 51,4\,\% (étendue) -- même conclusion, échantillon presque trois fois plus grand}
+\end{table}
+
+Cette stabilité confirme que l'avantage du nowcast n'est pas un artefact d'un
+petit échantillon incertain.
+
+% =========================================================
+\section{Transfer Learning national par transfert de features}
+
+Premier résultat du volet Transfer Learning prévu au sujet du stage : un
+modèle Ridge entraîné en walk-forward sur le panel d'entreprises cotées (41
+sociétés, 122 observations) produit un signal agrégé annuel, intégré comme
+variable supplémentaire dans le modèle national corrigé (section
+précédente~\ref{sec:audit}).
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{lr}
+\toprule
+\textbf{Indicateur} & \textbf{Valeur} \\
+\midrule
+MAE modèle avec transfert & 6,54 MMDH \\
+MAE modèle sans transfert (corrigé, ci-dessus) & 12,07 MMDH \\
+MAE naïf (persistance) & 7,94 MMDH \\
+Gain vs naïf & +17,6\,\% \\
+Années où le modèle bat le naïf & 4 / 7 \\
+Test des signes (p-value) & 1,00 \\
+Wilcoxon (p-value, indicatif) & 0,69 \\
+IC95 bootstrap (naïf $-$ modèle) & [$-$5,32~;~7,63] MMDH \\
+\bottomrule
+\end{tabular}
+\caption{Transfer Learning national : le signal transféré ramène le modèle national d'un net désavantage ($-52\,\%$) à un léger avantage (+17,6\,\%)}
+\end{table}
+
+L'intervalle de confiance inclut zéro : le résultat n'est pas démontré au
+sens statistique strict, avec seulement sept observations. C'est néanmoins
+le \textbf{seul cas de tout le projet où un modèle bat la persistance en
+moyenne}. Une variante avec un signal source enrichi (six variables
+structurelles au lieu d'une seule) a été testée par prudence, pour vérifier
+que ce résultat ne soit pas trivialement gonflable en ajoutant des
+variables : elle donne un résultat moins bon ($-26,7\,\%$ vs naïf), ce qui
+écarte cette hypothèse.
+
+% =========================================================
+\section{Test de robustesse du modèle national sur base historique élargie}
+
+\subsection{Motivation}
+Le modèle national corrigé (section~\ref{sec:audit}) conclut que la
+persistance bat le modèle, mais sur seulement sept années évaluables. Avec la
+série désormais étendue à vingt ans, ce résultat tient-il sur un échantillon
+plus large~?
+
+\subsection{Choix méthodologique (pré-enregistré avant tout résultat)}
+Étendre la fenêtre du panel d'entreprises cotées ``à composition fixe'' vers
+le passé réduit mécaniquement le nombre d'entreprises stables (sept sur
+2016--2025, contre trois seulement sur 2010--2025, une seule sur
+2006--2025). Le seuil minimal de trois entreprises a été fixé \emph{avant} de
+lancer le modèle, pour conserver un agrégat qui reste un minimum diversifié.
+
+\subsection{Résultat}
+\begin{table}[h!]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Base} & \textbf{Panel} & \textbf{Observations} & \textbf{Gain vs naïf} \\
+\midrule
+2016--2025 (section~\ref{sec:audit}) & 9 sociétés & 7 & $-52\,\%$ \\
+2006--2025 (élargie) & 3 sociétés & 18 & $-43,9\,\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+IC95 bootstrap (naïf $-$ modèle) : \textbf{[$-$4,94~;~$-$0,32] MMDH} --
+premier intervalle du projet qui exclut zéro, mais dans le sens défavorable
+au modèle. Gagner en profondeur historique s'est payé par une perte de
+représentativité du panel (trois entreprises de secteurs hétérogènes --
+boissons, mines, pharmacie -- au lieu de neuf). Le résultat déjà connu s'en
+trouve \textbf{confirmé et renforcé}, pas remis en cause.
+
+% =========================================================
+\section{Transfer Learning sectoriel}
+
+\subsection{Motivation et choix du secteur cible}
+Le Transfer Learning national transfère un signal vers l'IS agrégé de tout
+le pays. La question posée ensuite : ce même signal aide-t-il à prévoir l'IS
+d'un secteur précis, plus étroit~? Le secteur \textbf{Distributeurs} a été
+retenu avant tout résultat, sur un critère déjà documenté ailleurs dans le
+projet~: c'est le plus grand secteur non financier (dix-huit lignes
+firme-année, huit sociétés) où le modèle avec effets fixes sectoriels du
+projet ne bat déjà pas la persistance -- un secteur difficile par
+construction. Le signal transféré n'a pas été ré-entraîné (les sociétés
+Distributeurs ne pèsent que 9 des 122 observations du panel source, soit
+7\,\%, limitant la circularité).
+
+\subsection{Résultat}
+\begin{table}[h!]
+\centering
+\begin{tabular}{lccc}
+\toprule
+\textbf{Échantillon} & \textbf{Observations} & \textbf{Gain vs naïf} & \textbf{IC95 bootstrap} \\
+\midrule
+Complet & 15 & $-114\,\%$ & [$-$28,0~;~1,2] M MAD \\
+Sans LABEL VIE / TOTAL MAROC & 13 & proche de 0 & [$-$1,1~;~2,4] M MAD \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Le résultat global est tiré négativement par deux grandes sociétés (LABEL
+VIE, TOTAL MAROC, année 2025) sur lesquelles le modèle surestime fortement --
+leur dynamique d'IS est probablement trop spécifique pour qu'un signal
+macro-économique agrégé la capture. Sans elles, le résultat redevient proche
+de zéro : ni gain ni perte démontrée, sur un échantillon trop petit (treize
+observations) pour trancher. Le Transfer Learning sectoriel n'apporte donc
+pas de second résultat positif, contrairement à l'espoir de départ -- mais
+c'est un test propre et honnête.
+
+% =========================================================
+\section{Limites actuelles et prochaines étapes}
+
+\begin{travaux}
+\begin{itemize}[leftmargin=1.2em]
+  \item extension et validation glissante du panel entreprise, séparation
+        financier/non financier, intégration de variables bancaires ;
+  \item implémentation de la méthode nationale proposée en semaine 5 ;
+  \item audit indépendant ayant conduit au retrait du résultat initial
+        (43\,\%) et reconstruction complète et sourcée du modèle national ;
+  \item consolidation de la conclusion d'ensemble (persistance non battue à
+        aucun niveau testé) ;
+  \item production d'un résultat validé : actualisation de la prévision
+        2026 avec la donnée réelle de juin ;
+  \item vérification de la série historique d'IS national à partir de vingt
+        bulletins primaires TGR et extension à vingt années (2006--2025) ;
+  \item revalidation du nowcast sur cette base élargie (51,4\,\% de
+        réduction d'erreur sur dix-sept années, contre six précédemment) ;
+  \item implémentation du premier volet de Transfer Learning national par
+        transfert de features (+17,6\,\% vs naïf, non significatif -- seul
+        cas du projet où un modèle bat la persistance) ;
+  \item deux extensions testées et rapportées telles quelles : Transfer
+        Learning sectoriel (secteur Distributeurs, non concluant) et modèle
+        national reconstruit sur la série élargie ($-43,9\,\%$, confirme la
+        persistance) ;
+  \item consolidation des quatre résultats de la semaine dans une synthèse
+        unique (\texttt{synthese\_finale\_stage\_v1.xlsx}).
+\end{itemize}
+\end{travaux}
+
+Points encore ouverts :
+\begin{itemize}[leftmargin=1.2em]
+  \item nettoyage des scripts de comparaison multi-modèles devenus obsolètes
+        après la correction méthodologique (non supprimés faute de temps
+        cette semaine, mais signalés comme tels) ;
+  \item quelques anomalies mineures identifiées lors de l'audit (gestion des
+        conflits de valeurs bancaires, cohérence d'une figure de synthèse
+        sectorielle) restent à corriger ;
+  \item rédaction du rapport de synthèse final du stage à partir des quatre
+        résultats désormais stabilisés (nowcast, Transfer Learning national,
+        Transfer Learning sectoriel, robustesse du modèle national) ;
+  \item mise à jour du dépôt git (nombreux scripts de la semaine encore non
+        commités au moment de la rédaction de ce rapport).
+\end{itemize}
+
+\end{document}

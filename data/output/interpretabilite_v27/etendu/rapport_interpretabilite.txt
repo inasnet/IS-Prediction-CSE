@@ -1,0 +1,11 @@
+Expérience : etendu
+Variables : is_mad, chiffre_affaires, capitaux_propres, immobilisations_corporelles, resultat_avant_impot, resultat_net
+
+Variables dominantes selon le consensus :
+1. is_mad (score = 0.9528)
+2. capitaux_propres (score = 0.1351)
+3. resultat_net (score = 0.1336)
+
+Statut SHAP : SHAP exécuté avec succès.
+
+L'importance prédictive ne constitue pas une preuve de causalité.

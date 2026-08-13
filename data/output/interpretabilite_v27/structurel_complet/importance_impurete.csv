@@ -1,0 +1,13 @@
+﻿modele,variable,importance_impurete
+RandomForest,is_mad,0.5512889622388735
+RandomForest,immobilisations_corporelles,0.33386291766745785
+RandomForest,capitaux_propres,0.10938953786114948
+RandomForest,chiffre_affaires,0.005458582232519172
+ExtraTrees,is_mad,0.5035430471169033
+ExtraTrees,immobilisations_corporelles,0.3803778746071256
+ExtraTrees,chiffre_affaires,0.06296857358733307
+ExtraTrees,capitaux_propres,0.05311050468863799
+GradientBoosting,is_mad,0.8911740956394236
+GradientBoosting,immobilisations_corporelles,0.04938192910817242
+GradientBoosting,chiffre_affaires,0.03228046165529298
+GradientBoosting,capitaux_propres,0.027163513597111

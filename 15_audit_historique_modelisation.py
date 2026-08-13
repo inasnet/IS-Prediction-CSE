@@ -184,6 +184,13 @@ def accounting_checks(panel: pd.DataFrame) -> pd.DataFrame:
     return checks
 
 
+# En dessous de ce seuil, une ligne agrégée (résultat net, RCAI, ...) d'une
+# société cotée est implausible : c'est plutôt l'ordre de grandeur d'un
+# montant par action, signe probable que l'extraction a capté la mauvaise
+# ligne du tableau financier (fenêtre de contexte trop large en amont).
+IMPLAUSIBLY_SMALL_MAD = 1_000.0
+
+
 def detect_scale_breaks(panel: pd.DataFrame) -> pd.DataFrame:
     """Signaler les ruptures annuelles de facteur 100, sans conclure à une erreur."""
     rows = []
@@ -216,7 +223,18 @@ def detect_scale_breaks(panel: pd.DataFrame) -> pd.DataFrame:
         candidates["variable"] = variable
         candidates.rename(columns={variable: "valeur_actuelle"}, inplace=True)
         rows.append(candidates)
-    return pd.concat(rows, ignore_index=True) if rows else pd.DataFrame()
+    breaks = pd.concat(rows, ignore_index=True) if rows else pd.DataFrame()
+    if not breaks.empty:
+        breaks["hypothese"] = np.where(
+            breaks["valeur_actuelle"].abs().lt(IMPLAUSIBLY_SMALL_MAD)
+            | breaks["valeur_precedente"].abs().lt(IMPLAUSIBLY_SMALL_MAD),
+            "Valeur implausible pour un montant agrégé : probable confusion "
+            "avec un montant par action ou erreur d'extraction. "
+            "À vérifier en priorité contre la source avant modélisation.",
+            "Rupture d'échelle à vérifier manuellement (unité, périmètre "
+            "ou événement exceptionnel réel non exclu).",
+        )
+    return breaks
 
 
 def build_t_plus_one_sample(
@@ -247,6 +265,40 @@ def build_t_plus_one_sample(
         "decoupage_temporel",
     ]
     return sample[columns].sort_values(["annee_cible", "societe"])
+
+
+def sample_quality_flags(
+    sample: pd.DataFrame, panel: pd.DataFrame, checks: pd.DataFrame
+) -> pd.DataFrame:
+    """Signaler, sans les retirer, les lignes d'un échantillon t+1 qui reposent
+    sur un rattachement de périmètre provisoire ou un écart d'identité fiscale
+    à la date t. Sert à mesurer, pas à filtrer : les échantillons CSV eux-mêmes
+    ne sont pas modifiés."""
+    quality = panel[KEY + ["statut_perimetre_is"]].merge(
+        checks[KEY + ["alerte_fiscale", "alerte_bilan"]], on=KEY, how="left"
+    )
+    merged = sample.merge(quality, on=KEY, how="left")
+    merged["perimetre_provisoire"] = merged["statut_perimetre_is"].eq(
+        "provisoire_un_seul_type_disponible"
+    )
+    merged["ligne_a_risque"] = (
+        merged["perimetre_provisoire"]
+        | merged["alerte_fiscale"].fillna(False)
+        | merged["alerte_bilan"].fillna(False)
+    )
+    return merged[
+        [
+            "societe",
+            "annee",
+            "annee_cible",
+            "type_comptes_resolu",
+            "statut_perimetre_is",
+            "perimetre_provisoire",
+            "alerte_fiscale",
+            "alerte_bilan",
+            "ligne_a_risque",
+        ]
+    ].sort_values(["annee_cible", "societe"])
 
 
 def sample_summary(*samples: pd.DataFrame) -> pd.DataFrame:
@@ -297,6 +349,9 @@ def main() -> None:
     )
     summary_samples = sample_summary(structural, extended)
 
+    structural_quality = sample_quality_flags(structural, panel, checks)
+    extended_quality = sample_quality_flags(extended, panel, checks)
+
     summary = pd.DataFrame(
         [
             ("Période théorique demandée", "2000-2025"),
@@ -309,6 +364,14 @@ def main() -> None:
             ("Alertes de rupture d'échelle", len(scale_alerts)),
             ("Paires t+1 structurelles", len(structural)),
             ("Paires t+1 étendues", len(extended)),
+            (
+                "Paires t+1 structurelles à risque (périmètre provisoire ou écart d'identité)",
+                int(structural_quality["ligne_a_risque"].sum()),
+            ),
+            (
+                "Paires t+1 étendues à risque (périmètre provisoire ou écart d'identité)",
+                int(extended_quality["ligne_a_risque"].sum()),
+            ),
         ],
         columns=["indicateur", "valeur"],
     )
@@ -338,6 +401,8 @@ def main() -> None:
         checks.to_excel(writer, sheet_name="Controles comptables", index=False)
         scale_alerts.to_excel(writer, sheet_name="Alertes echelle", index=False)
         summary_samples.to_excel(writer, sheet_name="Echantillons", index=False)
+        structural_quality.to_excel(writer, sheet_name="Qualite structurel", index=False)
+        extended_quality.to_excel(writer, sheet_name="Qualite etendu", index=False)
         recommendations.to_excel(writer, sheet_name="Recommandations", index=False)
 
     print(summary.to_string(index=False))

@@ -1,0 +1,28 @@
+PRÉVISION OPÉRATIONNELLE DE L'IS 2026
+================================================
+
+Entreprises prédites : 76
+Entreprises exclues : 1
+Observations historiques utilisées : 122
+Feuille Excel 2025 utilisée : Panel historique
+
+Prévisions agrégées :
+- Total persistance 2026 : 18,901,805,726.37 MAD
+- Total régression 2026 : 18,957,882,008.88 MAD
+- Moyenne par entreprise, régression : 249,445,815.91 MAD
+- Médiane par entreprise, régression : 65,601,826.84 MAD
+
+Divergence entre modèles :
+- Divergence médiane : 34.28 %
+- Confiance élevée : 15 entreprises
+- Confiance moyenne : 14 entreprises
+- Confiance faible : 47 entreprises
+
+Variations extrêmes prévues (entreprises avec IS 2025 ≥ 1,000,000 MAD ; 10 entreprise(s) écartée(s) de ce classement car leur IS 2025 est trop proche de zéro pour qu'un pourcentage de variation soit interprétable) :
+- Plus forte hausse : Addoha (4723.22 %)
+- Plus forte baisse : SODEP-Marsa Maroc (-9.42 %)
+
+Bande indicative utilisée : prévision ± 43,207,644.49 MAD.
+Cette bande repose sur la MAE de test observée et ne constitue pas un intervalle de prédiction probabiliste formel.
+
+La persistance est une baseline. La régression est présentée comme modèle complémentaire interprétable.

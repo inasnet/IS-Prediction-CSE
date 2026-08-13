@@ -1,0 +1,39 @@
+{
+  "fichier_structurel": "C:\\Users\\HP\\Desktop\\var fin eco\\data\\output\\echantillon_t_plus_1_structurel_v27.csv",
+  "base_excel": "C:\\Users\\HP\\Desktop\\var fin eco\\data\\output\\base_is_financiere_finale_v27.xlsx",
+  "observations_historiques": {
+    "target": "is_cible_t_plus_1",
+    "feature_mapping": {
+      "is_mad": "is_mad",
+      "chiffre_affaires": "chiffre_affaires",
+      "capitaux_propres": "capitaux_propres",
+      "immobilisations_corporelles": "immobilisations_corporelles"
+    },
+    "observations_initiales": 122,
+    "observations_utilisees": 122,
+    "observations_exclues": 0
+  },
+  "donnees_2025": {
+    "feuille_excel": "Panel historique",
+    "observations_2025_initiales": 77,
+    "entreprises_exclues": 1,
+    "entreprises_utilisables": 76,
+    "feature_mapping": {
+      "is_mad": "is_mad",
+      "chiffre_affaires": "chiffre_affaires",
+      "capitaux_propres": "capitaux_propres",
+      "immobilisations_corporelles": "immobilisations_corporelles"
+    },
+    "company_column": "societe",
+    "sector_column": "secteur",
+    "year_column": "annee"
+  },
+  "entreprises_predites": 76,
+  "mae_reference": 43207644.486,
+  "modeles": [
+    "persistance",
+    "regression_lineaire"
+  ],
+  "predictions_negatives_regression": "ramenees_a_zero",
+  "annee_predite": 2026
+}

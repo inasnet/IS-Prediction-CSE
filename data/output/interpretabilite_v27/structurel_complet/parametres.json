@@ -1,0 +1,14 @@
+{
+  "experience": "structurel_complet",
+  "source": "C:\\Users\\HP\\Desktop\\var fin eco\\data\\output\\echantillon_t_plus_1_structurel_v27.csv",
+  "variables": [
+    "is_mad",
+    "chiffre_affaires",
+    "capitaux_propres",
+    "immobilisations_corporelles"
+  ],
+  "jeu_permutation": "validation_2022_2023",
+  "jeu_test_utilise": false,
+  "repetitions_stabilite_rf": 50,
+  "statut_shap": "SHAP exécuté avec succès."
+}

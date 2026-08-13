@@ -1,0 +1,15 @@
+﻿variable,taux_couverture_pct,valeurs_disponibles,valeurs_manquantes
+is_mad,100.0,749,0
+resultat_net,76.1,570,179
+capitaux_propres,63.3,474,275
+immobilisations_corporelles,61.1,458,291
+resultat_avant_impot,51.9,389,360
+ebit,44.1,330,419
+chiffre_affaires,42.5,318,431
+resultat_financier,36.7,275,474
+dettes_financieres,34.4,258,491
+total_actif,28.8,216,533
+tresorerie_equivalents,21.1,158,591
+ebitda,19.5,146,603
+impot_differe,12.8,96,653
+total_dettes,10.8,81,668

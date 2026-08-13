@@ -118,6 +118,14 @@ COMPANY_ALIASES = {
         "credit du maroc",
         "cdm",
     ],
+    "bcp": [
+        "banque centrale populaire",
+        "bcp",
+    ],
+    "centrale laitiere": [
+        "centrale danone",
+        "centrale laitiere",
+    ],
 }
 
 

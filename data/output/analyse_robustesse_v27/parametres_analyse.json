@@ -1,0 +1,27 @@
+{
+  "source_predictions": "C:\\Users\\HP\\Desktop\\var fin eco\\data\\output\\modeles_prediction_v27\\resultats_modeles_prediction.xlsx",
+  "jeu_analyse": "test uniquement",
+  "nombre_predictions": 1122,
+  "experiences": [
+    "etendu",
+    "structurel_complet",
+    "structurel_sur_echantillon_etendu"
+  ],
+  "modeles": [
+    "ElasticNet",
+    "ExtraTrees",
+    "GradientBoosting",
+    "HistGradientBoosting",
+    "Lasso",
+    "Mediane_historique_entreprise",
+    "Moyenne_historique_entreprise",
+    "Persistance_IS_t",
+    "RandomForest",
+    "Regression_lineaire",
+    "Ridge"
+  ],
+  "bootstrap_repetitions": 2000,
+  "bootstrap_unite": "entreprise",
+  "nouvel_entrainement": false,
+  "selection_sur_test": false
+}

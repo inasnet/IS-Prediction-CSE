@@ -1,0 +1,9 @@
+﻿modele,variable,coefficient_standardise,coefficient_absolu,signe
+Regression_lineaire,is_mad,316348686.64702904,316348686.64702904,positif
+Regression_lineaire,immobilisations_corporelles,-30550237.393655643,30550237.393655643,negatif
+Regression_lineaire,chiffre_affaires,12580310.42417146,12580310.42417146,positif
+Regression_lineaire,capitaux_propres,-9166668.021246789,9166668.021246789,negatif
+Ridge,is_mad,315550212.9606047,315550212.9606047,positif
+Ridge,immobilisations_corporelles,-29788459.648121618,29788459.648121618,negatif
+Ridge,chiffre_affaires,12359757.974207554,12359757.974207554,positif
+Ridge,capitaux_propres,-9005360.729494683,9005360.729494683,negatif

@@ -1,0 +1,5 @@
+﻿etape,observations,societes,perte_vs_etape_precedente
+1. Panel complet,749,87,0
+2. Après appariement t -> t+1 (même type de comptes),482,87,267
+3. Échantillon structurel (4 variables complètes),122,41,360
+"4. Échantillon étendu (+RCAI, +résultat net)",99,35,23

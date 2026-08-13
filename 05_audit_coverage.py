@@ -2,8 +2,7 @@
 
 from __future__ import annotations
 
-import re
-import unicodedata
+import runpy
 from pathlib import Path
 
 import pandas as pd
@@ -14,64 +13,16 @@ COMPANIES_FILE = BASE_DIR / "data" / "input" / "societes.xlsx"
 CATALOG_FILE = BASE_DIR / "data" / "intermediate" / "ammc_catalog.xlsx"
 OUTPUT_FILE = BASE_DIR / "data" / "output" / "audit_couverture_ammc.xlsx"
 
-ALIASES = {
-    "attijari wafa bank": ["attijariwafa bank"],
-    "bank of africa": ["bank of africa groupe bmce", "bmce", "boa"],
-    "bmce bank": ["bank of africa groupe bmce", "bmce", "boa"],
-    "banque centrale populaire": ["banque centrale populaire", "bcp"],
-    "bcp": ["banque centrale populaire", "bcp"],
-    "brasseries du maroc": ["societe des boissons du maroc", "sbm"],
-    "societe des boissons du maroc": ["societe des boissons du maroc", "sbm"],
-    "centrale laitiere": ["centrale danone", "centrale laitiere"],
-    "cnia saada": ["sanlam maroc", "saham assurance", "cnia saada"],
-    "disty rfa": ["disty technologies"],
-    "ennakl en dinar tunisien": ["ennakl automobiles"],
-    "lafargeholcim maroc": ["lafargeholcim maroc", "holcim maroc"],
-    "lafarge ciments": ["lafargeholcim maroc", "holcim maroc", "lafarge ciments"],
-    "les grandes marques et conserveries cherifiennes": ["lgmc"],
-    "miniere touissit": ["compagnie miniere de touissit", "cmt"],
-    "maroctelecom": ["maroc telecom"],
-    "res dar saada": ["residences dar saada", "rds"],
-    "sanlam maroc": ["sanlam maroc", "saham assurance"],
-    "taqa morocco": ["taqa morocco", "jlec"],
-}
-
-
-def normalize(value: object) -> str:
-    """Créer une forme canonique d'un nom de société ou d'émetteur."""
-    text = unicodedata.normalize("NFKD", str(value or ""))
-    text = "".join(char for char in text if not unicodedata.combining(char))
-    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", text.lower())).strip()
-
-
-def matches(company: str, issuer: str) -> bool:
-    """Tester la correspondance entre une société cible et un émetteur AMMC."""
-    company_n = normalize(company)
-    issuer_n = normalize(issuer)
-    if not company_n or not issuer_n:
-        return False
-    if company_n == issuer_n:
-        return True
-    company_compact = company_n.replace(" ", "")
-    issuer_compact = issuer_n.replace(" ", "")
-    if company_compact == issuer_compact:
-        return True
-    if issuer_n.startswith(company_n + " ") or company_n.startswith(issuer_n + " "):
-        return True
-    if min(len(company_compact), len(issuer_compact)) >= 6 and (
-        company_n in issuer_n or issuer_n in company_n
-    ):
-        return True
-    for alias in ALIASES.get(company_n, []):
-        alias_n = normalize(alias)
-        alias_compact = alias_n.replace(" ", "")
-        if alias_n == issuer_n or alias_compact == issuer_compact:
-            return True
-        if min(len(alias_compact), len(issuer_compact)) >= 4 and (
-            alias_n in issuer_n or issuer_n in alias_n
-        ):
-            return True
-    return False
+# La correspondance société <-> émetteur AMMC (alias, règles de sous-chaîne)
+# est importée depuis 02_download_reports.py, comme le fait déjà
+# 06_clean_manifest.py. Une copie locale avait fini par diverger de celle
+# réellement utilisée au téléchargement : cet audit rapprochait des sociétés
+# (ex. Centrale laitière -> Centrale Danone) que 02 ne rapprochait pas,
+# donnant une couverture apparente supérieure à la couverture réellement
+# téléchargée.
+_downloader = runpy.run_path(str(BASE_DIR / "02_download_reports.py"))
+normalize = _downloader["normalize_text"]
+matches = _downloader["issuer_matches"]
 
 
 def main() -> None:
