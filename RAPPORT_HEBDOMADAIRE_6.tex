@@ -120,9 +120,9 @@ Ministère de l'Économie et des\\Finances
 
 \vspace{1.5cm}
 {\large\bfseries Sujet du stage}\\[6pt]
-{\Large\bfseries Prévision de l'Impôt sur les Sociétés des\\
-entreprises cotées à la Bourse de Casablanca à\\
-partir de leurs états financiers}\\[4pt]
+{\Large\bfseries Prévision de l'Impôt sur les Sociétés au Maroc à\\
+partir des données financières des entreprises cotées\\
+à la Bourse de Casablanca}\\[4pt]
 {\large par Machine Learning et Transfer Learning}
 
 \vspace{1.5cm}
@@ -148,45 +148,26 @@ partir de leurs états financiers}\\[4pt]
 \section*{Résumé}
 \addcontentsline{toc}{section}{Résumé}
 
-Cette semaine a permis de mettre en œuvre la méthode proposée dans la revue de
-littérature de la semaine 5 (comparaison des modèles historique, cotées et
-combiné), et d'étendre en parallèle la modélisation entreprise par secteur
-d'activité. Une première implémentation du modèle national a produit un
-résultat très favorable (gain de 43\,\% sur la persistance, jugé
-statistiquement significatif). Une vérification indépendante et systématique
-de cette implémentation a cependant révélé un biais de sélection de modèle :
-le résultat ne résistait pas à une méthodologie strictement contrôlée. Le
-modèle a été entièrement reconstruit avec une cible correctement sourcée, un
-périmètre d'entreprises cotées stable dans le temps et une seule spécification
-fixée avant tout résultat. Le résultat obtenu est plus modeste, mais
-cohérent avec l'ensemble des résultats déjà observés au niveau entreprise et
-sectoriel : \textbf{aucun modèle testé dans ce projet, à quelque niveau que ce
-soit, ne bat de façon stable la simple persistance}. Un second résultat,
-lui authentiquement validé, a également été produit : une actualisation de
-la prévision 2026 à partir de la valeur réelle de juin 2026, qui réduit
-l'erreur de 63,8\,\% par rapport à la persistance sur six années de test
-historiques.
+Cette semaine a permis d'implémenter la méthode proposée en semaine 5 pour le
+modèle national. Une première version a produit un résultat très favorable
+(gain de 43\,\% sur la persistance, jugé significatif), mais un audit
+indépendant a révélé un biais de sélection (dix-sept spécifications comparées
+sur le même échantillon de test). Le modèle a été reconstruit avec une cible
+sourcée et une seule spécification pré-enregistrée : \textbf{aucun modèle
+testé, à quelque niveau que ce soit, ne démontre d'amélioration
+statistiquement robuste par rapport à la simple persistance}.
 
-À la suite de ce constat, la série historique nationale d'IS a été vérifiée
-directement à partir de vingt bulletins primaires de la Trésorerie Générale
-du Royaume et étendue de neuf à vingt années (2006--2025) ; le nowcast a été
-revalidé sur cette base élargie et confirmé (51,4\,\% de réduction d'erreur
-sur dix-sept années, contre 63,8\,\% sur six années précédemment -- même
-conclusion, échantillon bien plus large). Le premier volet de Transfer
-Learning prévu au sujet du stage a également été implémenté~: un signal
-entraîné sur le panel entreprise, transféré à la prévision nationale,
-l'améliore de 17,6\,\%, sans que l'écart soit démontré statistiquement --
-c'est néanmoins le seul cas de tout le projet où un modèle bat la
-persistance en moyenne. Dix explorations complémentaires ont ensuite été
-testées avec la même rigueur (transfert sectoriel, modèle national étendu,
-embeddings de texte, lags, tuning d'hyperparamètre par validation croisée
-imbriquée, SARIMAX, régime fiscal, secteur volatil, prédiction de direction)
-: sept sont négatives ou neutres, rapportées telles quelles. Deux apportent
-un résultat validé, tous deux fondés sur l'exploitation d'une information
-réellement disponible plutôt que sur une meilleure extrapolation du passé :
-la généralisation du nowcast à tous les mois de l'année (gain de 13\,\% à
-89\,\% selon le mois) et un intervalle de confiance calibré autour de la
-prévision (couverture empirique de 92,9\,\% pour une cible de 90\,\%).
+Deux résultats tiennent malgré tout. Le nowcast (juin réel $\to$ décembre)
+réduit l'erreur de 63,8\,\% sur six ans, confirmé à 51,4\,\% sur dix-sept ans
+après extension de la série historique à vingt ans (2006--2025, vingt
+bulletins TGR primaires vérifiés). Le Transfer Learning national améliore la
+prévision de 17,6\,\% (non significatif, mais seul cas où un modèle bat la
+persistance en moyenne). Neuf explorations complémentaires ont ensuite été
+testées avec la même rigueur : sept négatives ou neutres, et deux résultats
+validés supplémentaires -- le nowcast généralisé à tous les mois de l'année
+(gain de 13\,\% à 89\,\% selon le mois) et un intervalle de confiance calibré
+autour de la prévision (couverture empirique de 92,9\,\% pour une cible de
+90\,\%).
 
 % =========================================================
 \section{Où s'était arrêtée la semaine 5}
@@ -362,8 +343,9 @@ Cette convergence, obtenue à des niveaux et par des méthodes indépendantes,
 constitue en elle-même le résultat scientifique le plus robuste du stage :
 l'IS présente une inertie d'une année sur l'autre suffisamment forte, et le
 volume de données actuellement disponible est suffisamment restreint, pour
-qu'aucun modèle testé ne batte de façon fiable une simple règle de
-persistance. Ce diagnostic motive directement le recours au Transfer
+qu'aucun modèle testé ne démontre à ce stade une amélioration
+statistiquement robuste par rapport à une simple règle de persistance. Ce
+diagnostic motive directement le recours au Transfer
 Learning prévu dans le sujet du stage : la tâche cible (série nationale ou
 sectorielle) manque structurellement de données, mais une tâche source plus
 riche (le panel entreprise, 749 observations) est disponible pour être
@@ -499,7 +481,7 @@ lancer le modèle, pour conserver un agrégat qui reste un minimum diversifié.
 \toprule
 \textbf{Base} & \textbf{Panel} & \textbf{Observations} & \textbf{Gain vs naïf} \\
 \midrule
-2016--2025 (section~\ref{sec:audit}) & 9 sociétés & 7 & $-52\,\%$ \\
+2016--2025 (section~\ref{sec:audit}) & 7 sociétés & 7 & $-52\,\%$ \\
 2006--2025 (élargie) & 3 sociétés & 18 & $-43,9\,\%$ \\
 \bottomrule
 \end{tabular}
@@ -509,7 +491,7 @@ IC95 bootstrap (naïf $-$ modèle) : \textbf{[$-$4,94~;~$-$0,32] MMDH} --
 premier intervalle du projet qui exclut zéro, mais dans le sens défavorable
 au modèle. Gagner en profondeur historique s'est payé par une perte de
 représentativité du panel (trois entreprises de secteurs hétérogènes --
-boissons, mines, pharmacie -- au lieu de neuf). Le résultat déjà connu s'en
+boissons, mines, pharmacie -- au lieu de sept). Le résultat déjà connu s'en
 trouve \textbf{confirmé et renforcé}, pas remis en cause.
 
 % =========================================================
@@ -550,16 +532,16 @@ pas de second résultat positif, contrairement à l'espoir de départ -- mais
 c'est un test propre et honnête.
 
 % =========================================================
-\section{Dix explorations complémentaires}
+\section{Neuf explorations complémentaires}
 
-Après le Transfer Learning sectoriel, dix pistes supplémentaires ont été
+Après le Transfer Learning sectoriel, neuf pistes supplémentaires ont été
 testées avec la même discipline (spécification unique fixée avant tout
-résultat, rapportée telle quelle). Huit sont négatives ou neutres ; deux
+résultat, rapportée telle quelle). Sept sont négatives ou neutres ; deux
 apportent un résultat validé. Chacune répond soit à une demande explicite,
 soit à une lacune révélée par le résultat précédent ou par une revue de
 littérature dédiée.
 
-\subsection{Transfer Learning par embeddings de texte}
+\subsection{Piste 1 -- Transfer Learning par embeddings de texte}
 \textbf{Pourquoi} : autre stratégie de Transfer Learning, plus proche du sens
 usuel du terme (modèle de langage pré-entraîné transféré vers la tâche) que
 le transfert de features testé jusqu'ici. Corpus disponible et inexploité :
@@ -573,7 +555,7 @@ pertinents par recherche sémantique ($-1,1\,\%$, IC95 incluant zéro).
 mais même dans sa meilleure version le texte n'apporte pas de gain
 démontrable sur 93 observations.
 
-\subsection{Lags et croissance récente au niveau firme}
+\subsection{Piste 2 -- Lags et croissance récente au niveau firme}
 \textbf{Pourquoi} : tester si la trajectoire récente d'une entreprise
 (croissance ou déclin avant l'année t) contient un signal que les niveaux
 seuls (déjà utilisés) ne capturent pas.
@@ -583,7 +565,7 @@ pour le modèle structurel seul sur le même échantillon).
 -- ajouter la tendance récente dégrade la prévision au lieu de l'améliorer,
 signe que la dynamique n'a pas de mémoire au-delà du dernier niveau observé.
 
-\subsection{Tuning d'hyperparamètre par validation croisée imbriquée}
+\subsection{Piste 3 -- Tuning d'hyperparamètre par validation croisée imbriquée}
 \textbf{Pourquoi} : suggestion de l'encadrant (continuer à ajuster les
 hyperparamètres). Fait avec une validation croisée imbriquée -- l'alpha de
 la régression Ridge est choisi à chaque pli uniquement sur les données
@@ -597,7 +579,7 @@ qui, en cherchant honnêtement le meilleur réglage, conclut lui-même qu'il ne
 faut presque pas faire confiance aux variables financières disponibles.
 Confirmation indépendante et plus rigoureuse du résultat déjà connu.
 
-\subsection{SARIMAX sur les flux mensuels}
+\subsection{Piste 4 -- SARIMAX sur les flux mensuels}
 \textbf{Pourquoi} : vérifier si un vrai modèle SARIMAX (jamais testé
 proprement -- seule une version simplifiée figurait dans le résultat retiré)
 capture la saisonnalité claire des flux mensuels d'IS (pics de mars, juin,
@@ -608,7 +590,7 @@ septembre, décembre, calendrier des acomptes trimestriels).
 économétrique dédié, la persistance reste difficile à battre -- résultat
 toutefois le moins fiable de la session (échantillon très réduit).
 
-\subsection{Revue de littérature et trois pistes qui en découlent}
+\subsection{Revue de littérature (contexte des trois pistes suivantes)}
 Une revue de littérature a été menée pour vérifier si ce pattern (persistance
 difficile à battre) est documenté ailleurs. Résultat marquant : le toolkit du
 FMI \textit{How to Forecast Corporate Income Tax Revenues} affirme que l'IS
@@ -617,31 +599,33 @@ staffing, comprehensive data, and a stable tax design''. Une étude du Trésor
 de l'État de Victoria (Australie) montre qu'aucun modèle ML ne bat un simple
 AR(4) pour l'impôt sur les salaires (impôt stable), mais qu'un gain modeste
 existe pour les droits de mutation immobilière (impôt volatil) -- suggérant
-que le ML n'aide que pour les segments intrinsèquement cycliques. Trois
-pistes en ont directement découlé :
+que le ML n'aide que pour les segments intrinsèquement cycliques. Les trois
+pistes 5 à 7 ci-dessous en découlent directement.
 
-\begin{itemize}[leftmargin=1.2em]
-  \item \textbf{Indicateur de régime fiscal} -- ajout d'un indicateur binaire
-        marquant les années de réforme légale du taux d'IS (2008 : 35\,\%
-        $\to$ 30\,\% ; 2023-2026 : transition vers taux unifiés), motivé par
-        la recommandation du FMI d'intégrer explicitement les changements de
-        politique fiscale. Résultat : $-2,0\,\%$ (neutre) -- trop peu
-        d'années de réforme dans l'échantillon (3 sur 7) pour être
-        informatif.
-  \item \textbf{Transfer Learning sectoriel sur un secteur volatil} --
-        application du même signal de transfert (64-68) au secteur Mines
-        (Managem, SMI, Minière Touissit), choisi pour sa volatilité
-        économique réelle (cours des métaux) plutôt que sa difficulté ou sa
-        taille, suivant l'hypothèse australienne. Résultat : $-8,9\,\%$,
-        \textbf{IC95 bootstrap excluant zéro} -- la persistance bat le
-        modèle de façon statistiquement démontrée. L'hypothèse ne se
-        vérifie pas : la volatilité des Mines vient de chocs sur les cours
-        mondiaux, un type de volatilité différent de celle, macro-corrélée,
-        que l'étude australienne visait.
-  \item \textbf{Nowcast généralisé à tous les mois} -- voir ci-dessous.
-\end{itemize}
+\subsection{Piste 5 -- Indicateur de régime fiscal}
+\textbf{Pourquoi} : ajout d'un indicateur binaire marquant les années de
+réforme légale du taux d'IS (2008 : 35\,\% $\to$ 30\,\% ; 2023-2026 :
+transition vers taux unifiés), motivé par la recommandation du FMI
+d'intégrer explicitement les changements de politique fiscale plutôt que
+d'attendre qu'un modèle les devine depuis des ratios financiers.
+\textbf{Résultat} : $-2,0\,\%$ vs naïf (neutre).
+\textbf{Justification} : trop peu d'années de réforme dans l'échantillon
+(3 sur 7) pour être informatif -- variable économiquement bien motivée, mais
+échantillon trop petit pour en tirer parti.
 
-\subsection{Nowcast généralisé à tous les mois}
+\subsection{Piste 6 -- Transfer Learning sectoriel sur un secteur volatil (Mines)}
+\textbf{Pourquoi} : application du même signal de transfert (64-68) au
+secteur Mines (Managem, SMI, Minière Touissit), choisi pour sa volatilité
+économique réelle (cours des métaux) plutôt que sa difficulté ou sa taille,
+suivant l'hypothèse de l'étude australienne (le ML aide sur les segments
+volatils).
+\textbf{Résultat} : $-8,9\,\%$ vs naïf, \textbf{IC95 bootstrap excluant
+zéro} -- la persistance bat le modèle de façon statistiquement démontrée.
+\textbf{Justification} : l'hypothèse ne se vérifie pas ici : la volatilité
+des Mines vient de chocs sur les cours mondiaux, un type de volatilité
+différent de celle, macro-corrélée, que l'étude australienne visait.
+
+\subsection{Piste 7 -- Nowcast généralisé à tous les mois}
 \begin{resultat}
 \textbf{Pourquoi} : le nowcast juin$\to$décembre est le seul résultat solide
 de tout le projet. Plutôt que de chercher un nouveau modèle concurrent, cette
@@ -669,7 +653,7 @@ Limite : seulement 5 années évaluables (historique mensuel réduit), moins
 robuste que le résultat semestriel à 17 ans.
 \end{resultat}
 
-\subsection{Intervalle de confiance calibré}
+\subsection{Piste 8 -- Intervalle de confiance calibré}
 \begin{resultat}
 \textbf{Pourquoi} : après plusieurs tentatives de modélisation ponctuelle
 infructueuses, changement d'objectif -- au lieu de chercher à battre la
@@ -690,19 +674,7 @@ différentes. Un livrable différent de tout le reste : pas une compétition
 avec le naïf, une quantification honnête de son incertitude.
 \end{resultat}
 
-\subsection{Prédiction de la direction (hausse/baisse)}
-\textbf{Pourquoi} : dernière hypothèse testée -- même si l'ampleur du
-changement d'IS est imprévisible, la direction seule (hausse ou baisse)
-pourrait l'être moins.
-\textbf{Résultat} : au niveau firme (262 observations), le modèle atteint
-58,8\,\% d'exactitude contre 57,6\,\% pour le naïf (toujours prédire la
-hausse) -- gain de 1,1 point, test de McNemar $p=0{,}51$, non significatif.
-Au niveau national (7 observations), aucun gain.
-\textbf{Justification} : ferme la question -- ni l'ampleur ni la direction
-du changement d'IS ne sont prévisibles depuis les variables financières
-disponibles, à aucun des niveaux testés.
-
-\subsection{Transfer Learning par a priori (fine-tuning)}
+\subsection{Piste 9 -- Transfer Learning par a priori (fine-tuning)}
 \textbf{Pourquoi} : dernière variante de transfert testée -- au lieu
 d'ajouter la prédiction du modèle source comme une variable parmi d'autres
 (transfert par feature, déjà testé), réutiliser ses coefficients comme point
@@ -715,9 +687,9 @@ que l'approche sans a priori déjà testée.
 \textbf{Justification} : clôture le volet Transfer Learning -- cinq façons
 différentes de transférer l'information ont maintenant été testées
 (feature-transfer national et sectoriel $\times$2, a priori $\times$2) sans
-changer le constat : ce n'est pas la méthode de transfert qui limite le
-résultat, c'est l'absence de signal transférable dans les variables
-disponibles.
+changer le constat. Ces résultats suggèrent que la principale limite ne
+réside pas dans la méthode de transfert elle-même, mais dans la faiblesse
+du signal transférable contenu dans les variables actuellement disponibles.
 
 % =========================================================
 \section{Limites actuelles et prochaines étapes}
@@ -729,8 +701,9 @@ disponibles.
   \item implémentation de la méthode nationale proposée en semaine 5 ;
   \item audit indépendant ayant conduit au retrait du résultat initial
         (43\,\%) et reconstruction complète et sourcée du modèle national ;
-  \item consolidation de la conclusion d'ensemble (persistance non battue à
-        aucun niveau testé) ;
+  \item consolidation de la conclusion d'ensemble : aucune amélioration
+        statistiquement robuste par rapport à la persistance n'est
+        démontrée à ce stade ;
   \item production d'un résultat validé : actualisation de la prévision
         2026 avec la donnée réelle de juin ;
   \item vérification de la série historique d'IS national à partir de vingt
@@ -740,14 +713,13 @@ disponibles.
   \item implémentation du premier volet de Transfer Learning national par
         transfert de features (+17,6\,\% vs naïf, non significatif -- seul
         cas du projet où un modèle bat la persistance) ;
-  \item dix explorations complémentaires testées avec la même rigueur :
+  \item neuf explorations complémentaires testées avec la même rigueur :
         Transfer Learning sectoriel (Distributeurs, puis Mines pour sa
         volatilité), modèle national étendu, embeddings de texte (trois
         variantes), lags/croissance firme, tuning d'hyperparamètre par
         validation croisée imbriquée, SARIMAX sur flux mensuels, indicateur
-        de régime fiscal, prédiction de la direction (hausse/baisse),
-        Transfer Learning par a priori/fine-tuning -- huit négatives ou
-        neutres, rapportées telles quelles ;
+        de régime fiscal, Transfer Learning par a priori/fine-tuning -- sept
+        négatives ou neutres, rapportées telles quelles ;
   \item deux résultats validés supplémentaires : nowcast généralisé à tous
         les mois de l'année (gain de 13\,\% à 89\,\% selon le mois) et
         intervalle de confiance calibré autour de la prévision nationale
@@ -755,7 +727,7 @@ disponibles.
   \item revue de littérature dédiée (FMI, Trésor de l'État de Victoria) --
         confirme que la difficulté à battre la persistance pour l'IS est un
         phénomène documenté internationalement, pas propre à ce projet ;
-  \item consolidation des quatorze résultats de la semaine dans une synthèse
+  \item consolidation des treize résultats de la semaine dans une synthèse
         unique (\texttt{synthese\_finale\_stage\_v3.xlsx}).
 \end{itemize}
 \end{travaux}
@@ -768,7 +740,7 @@ Points encore ouverts :
   \item quelques anomalies mineures identifiées lors de l'audit (gestion des
         conflits de valeurs bancaires, cohérence d'une figure de synthèse
         sectorielle) restent à corriger ;
-  \item rédaction du rapport de synthèse final du stage à partir des quatorze
+  \item rédaction du rapport de synthèse final du stage à partir des treize
         résultats désormais stabilisés ;
   \item mise à jour du dépôt git (effectuée en cours de semaine, 412
         fichiers commités) ;

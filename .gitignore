@@ -21,6 +21,8 @@ data/reports_2025_extension/
 data/intermediate/
 logs/
 *.part
+data/input/rapports_annuels_agroalimentaire/
+data/input/depenses_fiscales/
 
 # Generated binary models and temporary visual reviews
 data/output/modeles_is/
@@ -28,7 +30,6 @@ data/output/review_2025/
 data/output/temp_*/
 
 # Local archives and generated caches
-archives_code/*.zip
 archives_code/scripts_apres_rapport_3/
 
 # Temporary report source created during this session
