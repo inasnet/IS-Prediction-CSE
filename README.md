@@ -28,7 +28,7 @@ utilisables :
 
 - un **nowcast intra-annuel** (utiliser l'information déjà réalisée en cours
   d'année pour affiner la prévision de fin d'année) ;
-- un **intervalle de confiance calibré** autour de la persistance, comme
+- un **intervalle de prédiction calibré** autour de la persistance, comme
   quantification honnête de l'incertitude plutôt qu'une fausse précision
   ponctuelle.
 
@@ -36,8 +36,8 @@ Ces deux résultats sont combinés dans un outil réutilisable :
 `outil_prevision_annuelle_is_depf.py` (voir
 `outil_prevision_annuelle_is_depf_GUIDE.md` pour le mode d'emploi).
 
-Le détail complet des explorations, résultats et justifications se trouve
-dans `RAPPORT_HEBDOMADAIRE_6.tex`.
+Les explorations et corrections méthodologiques récentes sont reproductibles
+avec les scripts versionnés et leurs livrables dans `data/output/`.
 
 ## Variable cible
 
@@ -71,8 +71,10 @@ Discipline anti-p-hacking suivie tout au long du projet :
 
 - spécification (variables, modèle, protocole de validation) figée avant
   tout résultat, jamais modifiée après coup ;
-- validation systématique à origine croissante ou LOOCV, sans fuite
-  temporelle ;
+- validation à origine croissante pour les séries nationales ; certaines
+  analyses exploratoires de panel utilisent une LOOCV imbriquée, dont la
+  limite temporelle est explicitement documentée et fait l'objet d'une
+  revalidation chronologique séparée ;
 - comparaison systématique avec un modèle naïf (persistance) ;
 - intervalles de confiance (bootstrap) pour juger la significativité, pas
   seulement le signe du gain ;
@@ -94,7 +96,6 @@ Discipline anti-p-hacking suivie tout au long du projet :
 ├── 77_generer_synthese_finale_stage_v3.py
 ├── outil_prevision_annuelle_is_depf.py   # outil réutilisable (nowcast + intervalle)
 ├── outil_prevision_annuelle_is_depf_GUIDE.md
-├── RAPPORT_HEBDOMADAIRE_6.tex             # rapport détaillé, toutes les pistes
 ├── ORGANISATION.md                        # détail des dossiers ci-dessous
 ├── pipeline_entreprise_v27/    # scripts 15-45 : panel entreprise, audit, validation
 ├── modele_national_v2/         # scripts 46-52, 62-63 : modèle national corrigé
@@ -163,6 +164,18 @@ requis) :
 ```bash
 python outil_prevision_annuelle_is_depf.py
 ```
+
+Contrôles complémentaires, sans écraser les résultats historiques :
+
+```bash
+python pistes_semaine6/107_validation_chronologique_algorithmes_panel_v1.py
+python pistes_semaine6/108_diagnostic_renforce_nowcast_v1.py
+python -m unittest discover -s tests -v
+```
+
+Pour reproduire exactement l'environnement audité, utiliser
+`requirements-lock.txt`. Le fichier `requirements.txt` reste la liste minimale
+non figée des dépendances.
 
 ## Principes de qualité
 

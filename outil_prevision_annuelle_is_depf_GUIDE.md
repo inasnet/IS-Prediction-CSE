@@ -9,13 +9,15 @@ d'année avec deux informations complémentaires :
   encaissé depuis janvier (dès qu'un mois est publié par la TGR). Plus
   l'année avance, plus il est précis (jusqu'à 89 % de réduction d'erreur par
   rapport à la simple reconduction de l'année précédente, au mois d'octobre).
-- **L'intervalle de confiance** : une fourchette réaliste autour de la
+- **L'intervalle de prédiction** : une fourchette réaliste autour de la
   reconduction de l'année précédente, construite à partir de l'historique
   des variations annuelles de l'IS. Utile dès le 1er janvier, même sans
   aucune donnée de l'année en cours.
 
-Les deux méthodes ont été validées par backtest sur plusieurs années
-(rapport hebdomadaire 6, pistes 7 et 8) -- cet outil ne fait que les
+Les deux méthodes ont été évaluées par backtest à origine croissante
+(rapports hebdomadaires 6 et 7). Le nowcast mensuel est actuellement évalué
+sur un petit nombre d'années récentes ; ses métriques doivent donc être lues
+avec leur nombre d'années de test. Cet outil ne fait que les
 réexécuter avec la donnée la plus récente, chaque année, sans qu'il soit
 nécessaire de relire ou modifier le code.
 
@@ -52,6 +54,22 @@ Ouvrir `data/output/prevision_annuelle_is_depf.xlsx` :
   confiance au chiffre du mois en cours.
 - **"Validation intervalle"** : le détail du backtest historique de
   l'intervalle, année par année.
+
+## Contrôles complémentaires
+
+Le diagnostic renforcé compare des fenêtres historiques de 3 et 5 ans et
+ajoute la médiane des erreurs absolues, la RMSE, le biais, les résultats année
+par année et trois figures :
+
+```
+python pistes_semaine6/108_diagnostic_renforce_nowcast_v1.py
+```
+
+Les tests de non-régression de l'outil se lancent avec :
+
+```
+python -m unittest discover -s tests -v
+```
 
 ## Ce que l'outil ne fait pas
 
