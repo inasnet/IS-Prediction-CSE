@@ -8,6 +8,11 @@ import numpy as np
 import pandas as pd
 
 import outil_prevision_annuelle_is_depf as outil
+from validation_donnees_is import (
+    auditer_regimes,
+    valider_serie_is,
+    verifier_absence_fuite,
+)
 
 
 def construire_cumuls() -> pd.DataFrame:
@@ -74,6 +79,57 @@ class TestOutilPrevision(unittest.TestCase):
             outil.position_nowcast_dans_intervalle(prevision),
             "entre le 75e et le 95e percentile",
         )
+
+
+class TestQualiteDonnees(unittest.TestCase):
+    def serie_valide(self) -> pd.DataFrame:
+        return pd.DataFrame(
+            {
+                "annee": [2023, 2023, 2024, 2024],
+                "mois": [6, 12, 6, 12],
+                "is_cumule_mdh": [50, 100, 60, 120],
+                "regime_montant": ["brut"] * 4,
+            }
+        )
+
+    def test_serie_valide_sans_erreur(self) -> None:
+        self.assertEqual(valider_serie_is(self.serie_valide()), [])
+
+    def test_colonne_obligatoire_absente(self) -> None:
+        erreurs = valider_serie_is(self.serie_valide().drop(columns="mois"))
+        self.assertTrue(any("mois" in erreur for erreur in erreurs))
+
+    def test_mois_hors_limites(self) -> None:
+        serie = self.serie_valide()
+        serie.loc[0, "mois"] = 13
+        self.assertIn("Mois hors de l'intervalle 1-12", valider_serie_is(serie))
+
+    def test_doublon_annee_mois(self) -> None:
+        serie = pd.concat([self.serie_valide(), self.serie_valide().iloc[[0]]])
+        self.assertIn("Doublons année-mois", valider_serie_is(serie))
+
+    def test_montant_negatif(self) -> None:
+        serie = self.serie_valide()
+        serie.loc[0, "is_cumule_mdh"] = -1
+        self.assertIn("Montant cumulé d'IS négatif", valider_serie_is(serie))
+
+    def test_valeur_obligatoire_manquante(self) -> None:
+        serie = self.serie_valide()
+        serie.loc[0, "is_cumule_mdh"] = np.nan
+        self.assertIn(
+            "Valeurs manquantes dans les colonnes obligatoires",
+            valider_serie_is(serie),
+        )
+
+    def test_audit_ne_fusionne_pas_les_regimes(self) -> None:
+        serie = self.serie_valide()
+        serie.loc[serie["annee"].eq(2023), "regime_montant"] = "net"
+        audit = auditer_regimes(serie)
+        self.assertEqual(set(audit["regime_montant"]), {"net", "brut"})
+
+    def test_controle_anti_fuite(self) -> None:
+        self.assertTrue(verifier_absence_fuite(2025, [2021, 2022, 2024]))
+        self.assertFalse(verifier_absence_fuite(2025, [2021, 2025]))
 
 
 if __name__ == "__main__":
