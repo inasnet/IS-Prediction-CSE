@@ -41,6 +41,17 @@ Transfer Learning comme modèle final, mais constitue une expérimentation
 scientifique utile sur les limites du transfert entre une cible micro et une
 cible fiscale nationale.
 
+Une validation complémentaire exploite désormais l'ensemble de l'historique
+national disponible depuis 2007, tout en séparant les recettes nettes
+(2007-2016) des recettes brutes (2017-2025). Le transfert direct est évalué sur
+quatre années nettes (2013-2016) et huit années brutes (2018-2025) : il dégrade
+la MAE de 135,5 % et 25,7 % respectivement par rapport à la persistance. Après
+calibration chronologique comme correction d'une moyenne historique, le gain
+est de 6,6 % sur quatre années brutes (2022-2025), mais le modèle ne gagne que
+deux années sur quatre. Sur les deux années nettes évaluables, il dégrade la
+MAE de 106,0 %. Ces résultats ne confirment donc pas un apport stable du
+transfert ; le léger gain récent reste exploratoire en raison de l'effectif.
+
 ## Challenger combiné
 
 Une correction du nowcast TGR par les indicateurs des entreprises et le signal
